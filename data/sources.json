@@ -1,0 +1,364 @@
+{
+  "_description": "企业出海全球化运营舆情风险管理 — 信息来源平台配置",
+  "_version": "1.0",
+  "_updated": "2026-07-15",
+  "_categories": {
+    "official_domestic": "国内官方权威平台（权威性最高）",
+    "overseas_primary": "海外原生舆情原始信源（一手舆论数据）",
+    "commercial_platforms": "商业化全球舆情监测平台（AI 自动抓取+情感研判）",
+    "international_thinktanks": "国际智库平台（深层背景分析）"
+  },
+
+  "sources": {
+
+    "official_domestic": {
+      "national_media": [
+        {
+          "name": "海外网舆情中心",
+          "url": "https://yuqing.haiwainet.cn",
+          "description": "人民日报海外版旗下，覆盖200+国家、87种语言，监测全球新闻网站、海外社交平台，输出中国出海企业品牌口碑、负面舆情事件案例、国别舆论环境报告",
+          "tags": ["官方", "舆情", "中企出海", "品牌口碑"],
+          "frequency": "daily",
+          "priority": 5
+        },
+        {
+          "name": "新华丝路",
+          "url": "https://silkroad.news.cn",
+          "description": "新华社中国经济信息社，中国品牌海外声量系统、全球项目舆情风险数据库、一带一路海外舆情报告",
+          "tags": ["新华社", "一带一路", "品牌声量", "项目风险"],
+          "frequency": "daily",
+          "priority": 5
+        },
+        {
+          "name": "当代中国与世界研究院",
+          "url": "https://www.accws.org.cn",
+          "description": "中国外文局下属，中央外宣舆情研判核心机构，发布《中国企业国际舆论环境年度报告》",
+          "tags": ["外文局", "国际传播", "舆论环境", "年度报告"],
+          "frequency": "weekly",
+          "priority": 4
+        },
+        {
+          "name": "环球网",
+          "url": "https://www.huanqiu.com",
+          "rss": "https://www.huanqiu.com/rss/news.xml",
+          "description": "环球时报旗下，国际新闻和舆情报道，适合中文关键词搜索测试",
+          "tags": ["国内", "国际新闻", "中文", "测试"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "参考消息",
+          "url": "https://www.cankaoxiaoxi.com",
+          "description": "新华通讯社主办，编译海外媒体对华报道，适合中企出海舆情测试",
+          "tags": ["国内", "外媒编译", "中文", "测试"],
+          "frequency": "daily",
+          "priority": 4
+        }
+      ],
+      "public_services": [
+        {
+          "name": "中国一带一路网",
+          "url": "https://www.yidaiyilu.gov.cn",
+          "description": "国家一带一路建设领导小组官网，发布各国法律法规、劳工政策、环保条例、反华舆论环境概况",
+          "tags": ["政策", "法律法规", "劳工", "环保"],
+          "frequency": "weekly",
+          "priority": 4
+        },
+        {
+          "name": "商务部对外投资和经济合作司",
+          "url": "https://fec.mofcom.gov.cn",
+          "description": "发布国别营商环境指南、海外安全提醒、NGO舆论倾向",
+          "tags": ["商务部", "营商环境", "安全提醒", "NGO"],
+          "frequency": "weekly",
+          "priority": 4
+        },
+        {
+          "name": "CBCSD全球治理数据平台",
+          "url": "https://www.adata.org.cn",
+          "description": "中国可持续发展工商理事会，收录60余国ESG规则、海外NGO诉求、企业舆情失败案例",
+          "tags": ["ESG", "NGO", "可持续发展", "舆情案例"],
+          "frequency": "weekly",
+          "priority": 3
+        }
+      ]
+    },
+
+    "overseas_primary": {
+      "news_agencies": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com",
+          "rss": "https://www.reuters.com/arc/outboundfeeds/v3/all/?outputType=xml",
+          "description": "路透社，全球新闻事实源头，各国媒体引用最多的通讯社",
+          "tags": ["通讯社", "全球", "英文", "一手信源"],
+          "frequency": "hourly",
+          "priority": 5
+        },
+        {
+          "name": "Associated Press",
+          "url": "https://apnews.com",
+          "description": "美联社，全球最大通讯社之一",
+          "tags": ["通讯社", "美国", "英文"],
+          "frequency": "hourly",
+          "priority": 5
+        },
+        {
+          "name": "Financial Times",
+          "url": "https://www.ft.com",
+          "description": "金融时报，全球商业财经新闻权威",
+          "tags": ["财经", "英国", "英文", "商业"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.com/news",
+          "rss": "https://feeds.bbci.co.uk/news/rss.xml",
+          "description": "英国广播公司，全球影响力最大媒体之一",
+          "tags": ["综合", "英国", "英文", "全球"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com",
+          "description": "美国有线电视新闻网",
+          "tags": ["综合", "美国", "英文"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com",
+          "description": "纽约时报，美国权威大报",
+          "tags": ["综合", "美国", "英文", "深度报道"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com",
+          "description": "卫报，英国主流大报，大量涉及中国企业报道",
+          "tags": ["综合", "英国", "英文"],
+          "frequency": "hourly",
+          "priority": 4
+        }
+      ],
+      "social_platforms": [
+        {
+          "name": "X (Twitter)",
+          "url": "https://twitter.com",
+          "api": "https://api.twitter.com/2/tweets/search/recent",
+          "description": "全球实时舆论场，网民/媒体/政客第一时间发声平台",
+          "tags": ["社交", "实时", "全球", "短文本"],
+          "frequency": "realtime",
+          "priority": 5
+        },
+        {
+          "name": "Facebook",
+          "url": "https://www.facebook.com",
+          "description": "全球最大社交网络，用户评论、公共主页是舆情核心来源",
+          "tags": ["社交", "全球化", "社区"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com",
+          "description": "图片社交平台，品牌视觉口碑传播阵地",
+          "tags": ["社交", "图片", "品牌"],
+          "frequency": "hourly",
+          "priority": 3
+        },
+        {
+          "name": "TikTok",
+          "url": "https://www.tiktok.com",
+          "description": "短视频平台，海外网红吐槽视频极易快速发酵成品牌危机",
+          "tags": ["短视频", "网红", "病毒传播"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com",
+          "description": "全球最大视频平台，测评视频、新闻评论是品牌口碑重要信源",
+          "tags": ["视频", "测评", "新闻"],
+          "frequency": "hourly",
+          "priority": 4
+        },
+        {
+          "name": "Reddit",
+          "url": "https://www.reddit.com",
+          "description": "海外最大论坛，分板块讨论，消费者真实反馈集中地",
+          "tags": ["论坛", "消费者", "匿名", "真实反馈"],
+          "frequency": "hourly",
+          "priority": 5
+        },
+        {
+          "name": "Quora",
+          "url": "https://www.quora.com",
+          "description": "海外问答社区，品牌相关问题回答",
+          "tags": ["问答", "品牌", "英文"],
+          "frequency": "daily",
+          "priority": 3
+        },
+        {
+          "name": "Trustpilot",
+          "url": "https://www.trustpilot.com",
+          "description": "全球消费者评价平台，跨境企业高频舆情来源",
+          "tags": ["评价", "消费者", "品牌信任"],
+          "frequency": "daily",
+          "priority": 4
+        },
+        {
+          "name": "Discord",
+          "url": "https://discord.com",
+          "description": "社群聊天平台，垂直兴趣社群讨论",
+          "tags": ["社群", "垂直", "即时通讯"],
+          "frequency": "daily",
+          "priority": 2
+        }
+      ],
+      "ngo_watchdogs": [
+        {
+          "name": "Amnesty International",
+          "url": "https://www.amnesty.org",
+          "description": "国际特赦组织，经常针对中国出海企业发布劳工、环保负面报告，是重大舆情导火索",
+          "tags": ["NGO", "人权", "劳工", "高风险"],
+          "frequency": "weekly",
+          "priority": 5
+        },
+        {
+          "name": "ILO (International Labour Organization)",
+          "url": "https://www.ilo.org",
+          "description": "国际劳工组织，发布全球劳工标准和企业合规报告",
+          "tags": ["NGO", "劳工", "联合国", "标准"],
+          "frequency": "weekly",
+          "priority": 4
+        },
+        {
+          "name": "Greenpeace",
+          "url": "https://www.greenpeace.org",
+          "description": "绿色和平，针对大型企业环保问题发布调查报告",
+          "tags": ["NGO", "环保", "调查报告", "高风险"],
+          "frequency": "weekly",
+          "priority": 5
+        }
+      ]
+    },
+
+    "commercial_platforms": {
+      "international": [
+        {
+          "name": "Brandwatch",
+          "url": "https://www.brandwatch.com",
+          "description": "全球老牌舆情系统，监测全部海外媒体、社交账号，正负情感分析、热点溯源",
+          "tags": ["商用", "全球", "情感分析", "热点溯源"],
+          "type": "commercial",
+          "priority": 3
+        },
+        {
+          "name": "Talkwalker",
+          "url": "https://www.talkwalker.com",
+          "description": "全球舆情监测，AI驱动社交聆听和消费者洞察",
+          "tags": ["商用", "AI", "社交聆听", "消费者洞察"],
+          "type": "commercial",
+          "priority": 3
+        }
+      ],
+      "domestic": [
+        {
+          "name": "沃观 Wovision",
+          "url": "https://www.wovision.com",
+          "description": "覆盖10万+全球媒体站点、2000余家海外智库，7×24小时预警、事件脉络分析、风险分级",
+          "tags": ["商用", "国内", "多语种", "预警"],
+          "type": "commercial",
+          "priority": 4
+        },
+        {
+          "name": "智慧星光 SUPINFOR",
+          "url": "https://www.supinfor.com",
+          "description": "150个国家监测网络，每日抓取海外社交媒体，新能源/机器人/跨境电商出海舆情监测",
+          "tags": ["商用", "国内", "行业垂直", "出海"],
+          "type": "commercial",
+          "priority": 4
+        },
+        {
+          "name": "美亚柏科",
+          "url": "https://www.300188.cn",
+          "description": "国内头部舆情服务商，输出中企出海舆情专项报告",
+          "tags": ["商用", "国内", "专项报告", "安全"],
+          "type": "commercial",
+          "priority": 3
+        },
+        {
+          "name": "识微科技",
+          "url": "https://www.civiw.com",
+          "description": "国内舆情监测服务商，多语种AI分析",
+          "tags": ["商用", "国内", "AI", "多语种"],
+          "type": "commercial",
+          "priority": 3
+        },
+        {
+          "name": "清博大数据",
+          "url": "https://www.gsdata.cn",
+          "description": "国内大数据舆情分析平台，国际版支持多语种",
+          "tags": ["商用", "国内", "大数据", "多语种"],
+          "type": "commercial",
+          "priority": 3
+        },
+        {
+          "name": "亿恩网-出海查",
+          "url": "https://www.ennews.com",
+          "description": "偏向跨境电商领域，亚马逊/TikTok差评监测",
+          "tags": ["商用", "跨境电商", "亚马逊", "差评监测"],
+          "type": "commercial",
+          "priority": 3
+        }
+      ]
+    },
+
+    "international_thinktanks": [
+      {
+        "name": "Brookings Institution",
+        "url": "https://www.brookings.edu",
+        "description": "布鲁金斯学会，发布地缘政治报告，分析西方国家民众对华态度变化",
+        "tags": ["智库", "美国", "地缘政治", "对华态度"],
+        "frequency": "weekly",
+        "priority": 5
+      },
+      {
+        "name": "Carnegie Endowment",
+        "url": "https://carnegieendowment.org",
+        "description": "卡内基国际和平基金会，国际关系和地缘政治深度分析",
+        "tags": ["智库", "国际关系", "地缘政治", "深度分析"],
+        "frequency": "weekly",
+        "priority": 5
+      },
+      {
+        "name": "Pew Research Center",
+        "url": "https://www.pewresearch.org",
+        "description": "皮尤研究中心，全球民意调查，各国普通民众对中国企业的好感度数据",
+        "tags": ["智库", "民调", "全球", "好感度"],
+        "frequency": "monthly",
+        "priority": 5
+      },
+      {
+        "name": "Observer Research Foundation (ORF)",
+        "url": "https://www.orfonline.org",
+        "description": "印度观察家研究基金会，南亚地区舆论倾向报告",
+        "tags": ["智库", "印度", "南亚", "区域"],
+        "frequency": "weekly",
+        "priority": 4
+      },
+      {
+        "name": "CSIS Indonesia",
+        "url": "https://www.csis.or.id",
+        "description": "印尼战略与国际研究中心，东南亚本土舆论倾向报告",
+        "tags": ["智库", "印尼", "东南亚", "区域"],
+        "frequency": "weekly",
+        "priority": 4
+      }
+    ]
+  }
+}

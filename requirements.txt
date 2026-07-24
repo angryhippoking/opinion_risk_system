@@ -1,0 +1,84 @@
+# ============================================================
+# 舆情风险监测平台 — 依赖清单
+# ============================================================
+# 安装: pip install -r requirements.txt
+# 推荐: uv pip install -r requirements.txt  (速度更快)
+# ============================================================
+
+# ── LangChain 核心 ──
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-ollama>=0.1.0
+langchain-chroma>=0.1.0
+
+# ── 向量存储 & Embedding ──
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+
+# ── API 服务 ──
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.12
+websockets>=13.0
+
+# ── 数据库 — SQLite ──
+sqlalchemy>=2.0.35
+aiosqlite>=0.20.0
+
+# ── 爬虫 ──
+requests>=2.31.0
+fake-useragent>=1.5.0
+chardet>=5.2.0
+lxml>=5.3.0
+beautifulsoup4>=4.12.0
+
+# ── 数据清洗 ──
+jieba>=0.42.1
+datasketch>=1.6.0
+
+# ── 语种识别 ──
+langdetect>=1.0.9
+
+# ── 工具 & 实用 ──
+python-dotenv>=1.0.0
+jinja2>=3.1.0
+pydantic>=2.0.0
+
+# ── Web 搜索（Agent 工具） ──
+ddgs>=9.0.0               # duckduckgo-search 官方继任包（优先使用）
+duckduckgo-search>=6.0.0  # 兼容回退
+wikipedia>=1.4.0
+
+# ── 日志 ──
+loguru>=0.7.0
+
+# ── 测试 ──
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
+
+# ════════════════════════════════════════════════════════════
+# 可选依赖（按需安装）
+# ════════════════════════════════════════════════════════════
+
+# ── 高性能向量检索 ──
+# faiss-cpu>=1.8.0
+
+# ── PDF / 文档解析 ──
+# pypdf>=4.0.0
+# python-docx>=1.1.0
+# openpyxl>=3.1.0
+
+# ── 多语言 NLP 增强 ──
+# transformers>=4.45.0
+# torch>=2.0.0
+# nltk>=3.9.0
+
+# ── 异步爬虫 ──
+# httpx>=0.28.0
+# aiohttp>=3.10.0
+
+# ── 开发调试 ──
+# rich>=13.0.0

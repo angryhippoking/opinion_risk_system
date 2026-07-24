@@ -1,0 +1,9 @@
+{
+  "_description": "采集器默认配置 — GUI 读取 companies[0].name 预填公司输入框",
+  "companies": [
+    {
+      "name": "比亚迪",
+      "aliases": ["BYD", "Build Your Dreams"]
+    }
+  ]
+}

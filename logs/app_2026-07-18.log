@@ -1,0 +1,141 @@
+2026-07-18 17:16:59.307 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-18 17:16:59.313 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-18 17:16:59.313 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-18 17:17:16.802 | INFO     | agent.alerter:evaluate:204 | [🔴 红色预警] [红色预警] 环保风险 — 青山矿业在巴西的镍加工厂因废水污染被环保组织指控 (alert_id=1)
+2026-07-18 17:17:41.338 | INFO     | agent.base:build:133 | Agent [ReActAgent] 构建完成，工具数: 0
+2026-07-18 17:17:41.339 | DEBUG    | agent.base:run:159 | 执行: 你好，请介绍一下你自己...
+2026-07-18 17:20:13.031 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-18 17:20:13.036 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-18 17:20:13.037 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-18 17:20:51.917 | INFO     | agent.base:build:133 | Agent [ConversationalAgent] 构建完成，工具数: 0
+2026-07-18 17:20:51.918 | DEBUG    | agent.base:run:159 | 执行: 你好，请介绍一下你自己...
+2026-07-18 17:21:05.790 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-18 17:21:05.793 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-18 17:21:05.793 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-18 17:21:15.200 | INFO     | agent.base:build:133 | Agent [ConversationalAgent] 构建完成，工具数: 0
+2026-07-18 17:21:15.200 | DEBUG    | agent.base:run:159 | 执行: 你好，请介绍一下你自己...
+2026-07-18 17:24:07.701 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-18 17:24:07.705 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-18 17:24:07.706 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-18 17:25:08.201 | INFO     | agent.base:build:133 | Agent [ConversationalAgent] 构建完成，工具数: 0
+2026-07-18 17:25:08.203 | DEBUG    | agent.base:run:159 | 执行: 你好，请介绍一下你自己...
+2026-07-18 17:59:59.470 | INFO     | agent.base:build:133 | Agent [ReActAgent] 构建完成，工具数: 0
+2026-07-18 17:59:59.471 | DEBUG    | agent.base:run:159 | 执行: 你好，请介绍一下你自己...
+2026-07-18 18:00:05.911 | INFO     | agent.base:build:133 | Agent [ConversationalAgent] 构建完成，工具数: 0
+2026-07-18 18:00:05.911 | DEBUG    | agent.base:run:159 | 执行: 你好，请介绍一下你自己...
+2026-07-18 18:10:33.582 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-18 18:10:33.587 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-18 18:10:33.587 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-18 18:11:45.046 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-18 18:11:45.048 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-18 18:11:45.049 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-18 18:29:06.307 | INFO     | agent.collector:search_and_collect:175 | 智能搜索: '小米 劳工' → 10 个平台
+2026-07-18 18:29:06.307 | INFO     | agent.collector:search_and_collect:180 |   搜索 [海外网舆情中心] ...
+2026-07-18 18:29:06.531 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Ayuqing.haiwainet.cn return None. params={'q': '小米 劳工 site:yuqing.haiwainet.cn'} content=None data=None
+2026-07-18 18:29:06.531 | INFO     | agent.collector:search_and_collect:180 |   搜索 [新华丝路] ...
+2026-07-18 18:29:06.628 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Asilkroad.news.cn return None. params={'q': '小米 劳工 site:silkroad.news.cn'} content=None data=None
+2026-07-18 18:29:06.628 | INFO     | agent.collector:search_and_collect:180 |   搜索 [当代中国与世界研究院] ...
+2026-07-18 18:29:06.738 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aaccws.org.cn return None. params={'q': '小米 劳工 site:accws.org.cn'} content=None data=None
+2026-07-18 18:29:06.738 | INFO     | agent.collector:search_and_collect:180 |   搜索 [中国一带一路网] ...
+2026-07-18 18:29:06.860 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Ayidaiyilu.gov.cn return None. params={'q': '小米 劳工 site:yidaiyilu.gov.cn'} content=None data=None
+2026-07-18 18:29:06.860 | INFO     | agent.collector:search_and_collect:180 |   搜索 [商务部对外投资和经济合作司] ...
+2026-07-18 18:29:06.923 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search ConnectError: error sending request for url (https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Afec.mofcom.gov.cn) > client error (Connect) > peer misbehaved: SelectedUnofferedKxGroup
+2026-07-18 18:29:06.923 | INFO     | agent.collector:search_and_collect:180 |   搜索 [CBCSD全球治理数据平台] ...
+2026-07-18 18:29:07.049 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aadata.org.cn return None. params={'q': '小米 劳工 site:adata.org.cn'} content=None data=None
+2026-07-18 18:29:07.049 | INFO     | agent.collector:search_and_collect:180 |   搜索 [Reuters] ...
+2026-07-18 18:29:07.164 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Areuters.com return None. params={'q': '小米 劳工 site:reuters.com'} content=None data=None
+2026-07-18 18:29:07.164 | INFO     | agent.collector:search_and_collect:180 |   搜索 [Associated Press] ...
+2026-07-18 18:29:07.273 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aapnews.com return None. params={'q': '小米 劳工 site:apnews.com'} content=None data=None
+2026-07-18 18:29:07.274 | INFO     | agent.collector:search_and_collect:180 |   搜索 [Financial Times] ...
+2026-07-18 18:29:07.306 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search ConnectError: error sending request for url (https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aft.com) > client error (Connect) > peer misbehaved: SelectedUnofferedKxGroup
+2026-07-18 18:29:07.307 | INFO     | agent.collector:search_and_collect:180 |   搜索 [BBC News] ...
+2026-07-18 18:29:07.437 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Abbc.com return None. params={'q': '小米 劳工 site:bbc.com'} content=None data=None
+2026-07-18 18:29:07.437 | INFO     | agent.collector:search_and_collect:209 | 智能搜索完成: 0 条原始 / 有效清洗
+2026-07-18 18:31:12.006 | INFO     | agent.collector:search_and_collect:175 | 智能搜索: '小米 劳工' → 10 个平台
+2026-07-18 18:31:12.006 | INFO     | agent.collector:search_and_collect:180 |   搜索 [海外网舆情中心] ...
+2026-07-18 18:31:12.218 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Ayuqing.haiwainet.cn return None. params={'q': '小米 劳工 site:yuqing.haiwainet.cn'} content=None data=None
+2026-07-18 18:31:12.219 | INFO     | agent.collector:search_and_collect:180 |   搜索 [新华丝路] ...
+2026-07-18 18:31:12.346 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Asilkroad.news.cn return None. params={'q': '小米 劳工 site:silkroad.news.cn'} content=None data=None
+2026-07-18 18:31:12.347 | INFO     | agent.collector:search_and_collect:180 |   搜索 [当代中国与世界研究院] ...
+2026-07-18 18:31:12.473 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aaccws.org.cn return None. params={'q': '小米 劳工 site:accws.org.cn'} content=None data=None
+2026-07-18 18:31:12.473 | INFO     | agent.collector:search_and_collect:180 |   搜索 [中国一带一路网] ...
+2026-07-18 18:31:12.579 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Ayidaiyilu.gov.cn return None. params={'q': '小米 劳工 site:yidaiyilu.gov.cn'} content=None data=None
+2026-07-18 18:31:12.579 | INFO     | agent.collector:search_and_collect:180 |   搜索 [商务部对外投资和经济合作司] ...
+2026-07-18 18:31:12.684 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Afec.mofcom.gov.cn return None. params={'q': '小米 劳工 site:fec.mofcom.gov.cn'} content=None data=None
+2026-07-18 18:31:12.685 | INFO     | agent.collector:search_and_collect:180 |   搜索 [CBCSD全球治理数据平台] ...
+2026-07-18 18:31:12.819 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aadata.org.cn return None. params={'q': '小米 劳工 site:adata.org.cn'} content=None data=None
+2026-07-18 18:31:12.819 | INFO     | agent.collector:search_and_collect:180 |   搜索 [Reuters] ...
+2026-07-18 18:31:12.946 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Areuters.com return None. params={'q': '小米 劳工 site:reuters.com'} content=None data=None
+2026-07-18 18:31:12.946 | INFO     | agent.collector:search_and_collect:180 |   搜索 [Associated Press] ...
+2026-07-18 18:31:13.063 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aapnews.com return None. params={'q': '小米 劳工 site:apnews.com'} content=None data=None
+2026-07-18 18:31:13.063 | INFO     | agent.collector:search_and_collect:180 |   搜索 [Financial Times] ...
+2026-07-18 18:31:13.118 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search ConnectError: error sending request for url (https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Aft.com) > client error (Connect) > peer misbehaved: SelectedUnofferedKxGroup
+2026-07-18 18:31:13.119 | INFO     | agent.collector:search_and_collect:180 |   搜索 [BBC News] ...
+2026-07-18 18:31:13.272 | WARNING  | agent.collector:_search_single_source:237 | 搜索失败: https://www.bing.com/search?q=%E5%B0%8F%E7%B1%B3+%E5%8A%B3%E5%B7%A5+site%3Abbc.com return None. params={'q': '小米 劳工 site:bbc.com'} content=None data=None
+2026-07-18 18:31:13.273 | INFO     | agent.collector:search_and_collect:209 | 智能搜索完成: 0 条原始 / 有效清洗
+2026-07-18 18:37:29.282 | INFO     | agent.collector:search_and_collect:185 | 智能搜索: '小米 劳工' → 38 个平台
+2026-07-18 19:10:44.024 | INFO     | agent.collector:search_and_collect:185 | 智能搜索: '小米 劳工' → 38 个平台
+2026-07-18 19:13:43.801 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 38 个平台 (超时:15s)
+2026-07-18 19:14:25.217 | WARNING  | agent.collector:search_and_collect:206 |   [Reuters] 超时(15s)，跳过
+2026-07-18 19:16:55.976 | WARNING  | agent.collector:search_and_collect:206 |   [Financial Times] 超时(15s)，跳过
+2026-07-18 19:18:05.242 | WARNING  | agent.collector:search_and_collect:206 |   [BBC News] 超时(15s)，跳过
+2026-07-18 19:20:02.405 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 38 个平台 (超时:15s)
+2026-07-18 19:20:43.663 | WARNING  | agent.collector:search_and_collect:207 |   [Reuters] ⏰ 超时(15s)
+2026-07-18 19:23:13.999 | WARNING  | agent.collector:search_and_collect:207 |   [Financial Times] ⏰ 超时(15s)
+2026-07-18 19:24:23.216 | WARNING  | agent.collector:search_and_collect:207 |   [BBC News] ⏰ 超时(15s)
+2026-07-18 19:33:11.615 | INFO     | agent.collector:_collect_one:324 | 采集完成 [Amnesty International]: 6/10 条入库
+2026-07-18 19:36:11.377 | INFO     | agent.collector:_collect_one:324 | 采集完成 [美亚柏科]: 1/5 条入库
+2026-07-18 19:59:19.110 | WARNING  | agent.collector:search_and_collect:179 | 未找到匹配平台: ['https://yuqing.haiwainet.cn']
+2026-07-18 20:04:27.313 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:04:39.741 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:05:07.570 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:05:07.917 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:05:25.350 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:05:25.663 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:05:37.840 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:05:52.937 | WARNING  | agent.collector:search_and_collect:207 |   [Amnesty International] ⏰ 超时(15s)
+2026-07-18 20:06:04.528 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:06:19.623 | WARNING  | agent.collector:search_and_collect:207 |   [BBC News] ⏰ 超时(15s)
+2026-07-18 20:06:23.831 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:06:24.918 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:08:18.030 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:08:25.512 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:08:32.601 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:08:40.376 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:09:22.586 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 劳工' → 1 个平台 (超时:15s)
+2026-07-18 20:09:30.134 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:09:39.748 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米 污染' → 1 个平台 (超时:15s)
+2026-07-18 20:09:47.327 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:11:16.899 | INFO     | agent.collector:search_and_collect:188 | 智能搜索: '小米' → 1 个平台 (超时:15s)
+2026-07-18 20:11:24.148 | INFO     | agent.collector:search_and_collect:249 | 智能搜索完成: 0 条匹配, 1 个源
+2026-07-18 20:12:13.906 | INFO     | agent.collector:_collect_one:324 | 采集完成 [环球网]: 2/5 条入库

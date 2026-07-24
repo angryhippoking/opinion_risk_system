@@ -1,0 +1,159 @@
+2026-07-24 09:43:38.589 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-24 09:44:00.233 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-24 09:44:00.257 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-24 09:44:05.239 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-24 09:44:05.665 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-24 09:47:28.415 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-24 09:47:28.419 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-24 09:47:28.419 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-24 09:47:53.743 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-24 09:47:54.703 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-24 09:47:54.725 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-24 09:47:55.841 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:47:55.841 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-24 09:47:56.340 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-24 09:47:56.665 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-24 09:48:01.382 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-24 09:48:06.067 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 5
+2026-07-24 09:48:06.098 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 6
+2026-07-24 09:48:11.096 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 7
+2026-07-24 09:48:11.659 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 8
+2026-07-24 09:50:36.857 | INFO     | agent.reporter:generate:161 | 开始生成daily报告: 2026-07-23 00:00:00 ~ 2026-07-23 23:59:59
+2026-07-24 09:50:36.857 | INFO     | agent.collector:realtime_collect:442 | 实时采集 [比亚迪] 2026-07-24 00:00 ~ 09:50
+2026-07-24 09:50:36.860 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-24 09:50:36.988 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 20 条舆情
+2026-07-24 09:50:36.992 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-24 09:50:36.992 | DEBUG    | agent.base:run:159 | 执行: 请执行一次【实时舆情采集】。
+
+- 目标关键词：比亚迪
+- 采集时间窗：2026-07-24 00:00 至 2026-07-24 09:50（今日 0 点到当前，只保存此窗口内发布的内容）
+- 目标...
+2026-07-24 09:50:36.998 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-24 09:50:37.003 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 24 条预警
+2026-07-24 09:50:37.003 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-24 09:50:37.007 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-24 09:50:37.007 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-23 00:00 ~ 2026-07-23 23:59
+
+## 数据统计摘要
+- 舆情总数: 20 条
+-...
+2026-07-24 09:50:37.020 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-24 09:50:37.029 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-24 09:50:37.039 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-24 09:50:41.093 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news 2026」...
+2026-07-24 09:50:41.093 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 海外 舆情 2026年7月」...
+2026-07-24 09:50:41.093 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD stock review opinion July 2026」...
+2026-07-24 09:50:41.093 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall investigation complaint 2026」...
+2026-07-24 09:50:42.388 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news 2026」→ 10 条候选
+2026-07-24 09:50:43.567 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 海外 舆情 2026年7月」→ 10 条候选
+2026-07-24 09:50:46.023 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall investigation complaint 2026」→ 10 条候选
+2026-07-24 09:50:46.269 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD stock review opinion July 2026」→ 10 条候选
+2026-07-24 09:50:51.088 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 24 2026 news」...
+2026-07-24 09:50:51.089 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 2026年7月24日 最新」...
+2026-07-24 09:50:51.090 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD complaint customer issue July 2026」...
+2026-07-24 09:50:51.091 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall July 23 24 2026」...
+2026-07-24 09:50:52.524 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 24 2026 news」→ 10 条候选
+2026-07-24 09:50:52.540 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD complaint customer issue July 2026」→ 10 条候选
+2026-07-24 09:50:52.871 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 2026年7月24日 最新」→ 10 条候选
+2026-07-24 09:50:57.250 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall July 23 24 2026」→ 10 条候选
+2026-07-24 09:51:00.763 | INFO     | agent.reporter:_save_report:334 | 报告已写入数据库: id=8
+2026-07-24 09:51:00.765 | INFO     | agent.reporter:_save_to_file:369 | 报告已保存到文件: D:\code\opinion_risk_system_6\outputs\daily\舆情日报_2026-07-23_20260724_095100.md
+2026-07-24 09:51:00.765 | INFO     | agent.reporter:generate:196 | 报告生成完成: 舆情日报 2026-07-23, 长度=3474 字符
+2026-07-24 09:51:03.339 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"July 24, 2026" BYD」...
+2026-07-24 09:51:03.339 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 today news July 24」...
+2026-07-24 09:51:03.347 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall 115000 July 24 2026」...
+2026-07-24 09:51:05.738 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 today news July 24」→ 10 条候选
+2026-07-24 09:51:06.078 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"July 24, 2026" BYD」→ 10 条候选
+2026-07-24 09:51:07.612 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall 115000 July 24 2026」→ 10 条候选
+2026-07-24 09:51:12.536 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「site:reuters.com BYD July 24 2026」...
+2026-07-24 09:51:12.564 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「site:bloomberg.com BYD July 2026」...
+2026-07-24 09:51:12.665 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 市值 2026年7月24日 最新消息」...
+2026-07-24 09:51:12.800 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" OR "July 24" OR "24 July" 2026 news opinion」...
+2026-07-24 09:51:14.953 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「site:reuters.com BYD July 24 2026」→ 10 条候选
+2026-07-24 09:51:15.562 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 市值 2026年7月24日 最新消息」→ 10 条候选
+2026-07-24 09:51:18.033 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「site:bloomberg.com BYD July 2026」→ 10 条候选
+2026-07-24 09:51:20.449 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" OR "July 24" OR "24 July" 2026 news opinion」→ 10 条候选
+2026-07-24 09:51:26.851 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 10 个 URL（并发）
+2026-07-24 09:51:28.616 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://forcar.org/brand/byd/: 403 Client Error: Forbidden for url: https://forcar.org/brand/byd/，1.5s 后重试
+2026-07-24 09:51:38.806 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.ixbt.com/news/2026/07/22/v-kitae-u-krossovera-byd-tang-vo-vremja-dvizhenija-otorvalsja-motor-no-mashina-smogla-samostojatelno-ehat-dalshe.html: HTTPSConnectionPool(host='www.ixbt.com', port=443): Read timed out. (read timeout=8)，1.5s 后重试
+2026-07-24 09:51:47.331 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「site:reddit.com BYD 2026」...
+2026-07-24 09:51:47.332 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today morning July 24 2026」...
+2026-07-24 09:51:47.351 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月24日 今早 新闻」...
+2026-07-24 09:51:47.378 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Denza N9 launch July 24 2026」...
+2026-07-24 09:51:48.453 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月24日 今早 新闻」→ 10 条候选
+2026-07-24 09:51:48.474 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「site:reddit.com BYD 2026」→ 10 条候选
+2026-07-24 09:51:52.634 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today morning July 24 2026」→ 10 条候选
+2026-07-24 09:51:52.882 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Denza N9 launch July 24 2026」→ 10 条候选
+2026-07-24 09:51:57.670 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 5 个 URL（并发）
+2026-07-24 09:52:03.477 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「euronews BYD Hungary probe July 24 2026」...
+2026-07-24 09:52:03.477 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 最新 July 24 2026 早上」...
+2026-07-24 09:52:03.478 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" stock price July 24 2026」...
+2026-07-24 09:52:03.479 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news 24 July 2026 morning latest」...
+2026-07-24 09:52:05.613 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news 24 July 2026 morning latest」→ 10 条候选
+2026-07-24 09:52:05.645 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「euronews BYD Hungary probe July 24 2026」→ 10 条候选
+2026-07-24 09:52:05.705 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 最新 July 24 2026 早上」→ 10 条候选
+2026-07-24 09:52:08.826 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" stock price July 24 2026」→ 10 条候选
+2026-07-24 09:52:14.232 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today "hours ago" OR "minutes ago"」...
+2026-07-24 09:52:14.233 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 海狮06 上市 7月24日 最新报道」...
+2026-07-24 09:52:14.234 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Sealion 06 launch July 24 2026 price range」...
+2026-07-24 09:52:15.586 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Sealion 06 launch July 24 2026 price range」→ 10 条候选
+2026-07-24 09:52:17.231 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today "hours ago" OR "minutes ago"」→ 10 条候选
+2026-07-24 09:52:18.416 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 海狮06 上市 7月24日 最新报道」→ 10 条候选
+2026-07-24 09:52:23.786 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 6 个 URL（并发）
+2026-07-24 09:52:24.224 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://aseannow.com/topic/1317491-to-byd-or-not-to-byd/: 403 Client Error: Forbidden for url: https://aseannow.com/topic/1317491-to-byd-or-not-to-byd/，1.5s 后重试
+2026-07-24 09:52:24.427 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.drive.com.au/news/byd-wants-to-break-the-record-for-the-worlds-fastest-car-which-it-already-holds/: 403 Client Error: Forbidden for url: https://www.drive.com.au/news/byd-wants-to-break-the-record-for-the-worlds-fastest-car-which-it-already-holds/，1.5s 后重试
+2026-07-24 09:52:31.698 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 最新新闻 7月24日」...
+2026-07-24 09:52:31.719 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "breaking" OR "just in" July 2026」...
+2026-07-24 09:52:31.721 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD battery blade 2.0 news July 2026」...
+2026-07-24 09:52:33.460 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 最新新闻 7月24日」→ 10 条候选
+2026-07-24 09:52:34.090 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD battery blade 2.0 news July 2026」→ 10 条候选
+2026-07-24 09:52:37.218 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "breaking" OR "just in" July 2026」→ 10 条候选
+2026-07-24 09:52:41.628 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 6 个 URL（并发）
+2026-07-24 09:52:49.428 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「中国品牌插电混动 PHEV 欧洲 34% 2026年7月」...
+2026-07-24 09:52:49.429 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「快科技 BYD 7月24日 2026 最新消息」...
+2026-07-24 09:52:49.431 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Australia sales July 24 2026」...
+2026-07-24 09:52:52.335 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Australia sales July 24 2026」→ 10 条候选
+2026-07-24 09:52:53.359 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「快科技 BYD 7月24日 2026 最新消息」→ 10 条候选
+2026-07-24 09:52:53.901 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「中国品牌插电混动 PHEV 欧洲 34% 2026年7月」→ 10 条候选
+2026-07-24 09:52:59.487 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 5 个 URL（并发）
+2026-07-24 09:53:05.193 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 财富中国500强 2026年7月24日」...
+2026-07-24 09:53:05.212 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Brazil factory 100000 vehicles July 24 2026」...
+2026-07-24 09:53:05.213 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Wang Chuanfu Thailand delivery July 24 2026」...
+2026-07-24 09:53:06.515 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 财富中国500强 2026年7月24日」→ 10 条候选
+2026-07-24 09:53:06.690 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Brazil factory 100000 vehicles July 24 2026」→ 10 条候选
+2026-07-24 09:53:06.884 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Wang Chuanfu Thailand delivery July 24 2026」→ 10 条候选
+2026-07-24 09:53:11.274 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 海狮06 上市 7月24日 2026 售价」...
+2026-07-24 09:53:11.276 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Sealion 6 launch July 24 2026 price」...
+2026-07-24 09:53:12.637 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 海狮06 上市 7月24日 2026 售价」→ 10 条候选
+2026-07-24 09:53:13.917 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Sealion 6 launch July 24 2026 price」→ 10 条候选
+2026-07-24 09:53:20.116 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「快科技 比亚迪 欧洲 PHEV 34% 7月24日」...
+2026-07-24 09:53:20.117 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD market cap July 24 2026 115 billion」...
+2026-07-24 09:53:20.118 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 股价 7月24日 2026 最新」...
+2026-07-24 09:53:22.123 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD market cap July 24 2026 115 billion」→ 10 条候选
+2026-07-24 09:53:22.542 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「快科技 比亚迪 欧洲 PHEV 34% 7月24日」→ 10 条候选
+2026-07-24 09:53:25.629 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 股价 7月24日 2026 最新」→ 10 条候选
+2026-07-24 09:53:35.801 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-24 09:56:28.338 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:56:28.339 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 7
+2026-07-24 09:56:28.340 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:56:28.340 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 6
+2026-07-24 09:56:28.729 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:56:28.729 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 5
+2026-07-24 09:56:28.729 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:56:28.729 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 4
+2026-07-24 09:56:29.037 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:56:29.038 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 3
+2026-07-24 09:56:29.038 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 09:56:29.038 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-24 10:26:07.803 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 10:26:07.803 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-24 10:26:07.804 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-24 10:26:07.804 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0

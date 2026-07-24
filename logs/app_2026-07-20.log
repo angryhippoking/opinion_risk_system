@@ -1,0 +1,263 @@
+2026-07-20 00:43:38.276 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 00:43:38.277 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 00:43**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 00:43）发布的信息。
+搜索...
+2026-07-20 00:43:42.128 | INFO     | agent.analyzer:_ensure_knowledge_base:121 | 知识库已就绪，案例数: 12
+2026-07-20 00:43:42.131 | INFO     | agent.analyzer:analyze:183 | 检索到 3 个相似案例
+2026-07-20 00:43:42.131 | DEBUG    | agent.analyzer:analyze:191 | 分析文本 (前100字): Xiaomi launches new solar-powered security camera with dual 3K cameras, 4G & AI tracking
+Xiaomi has ...
+2026-07-20 00:43:42.134 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-20 00:43:42.134 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Xiaomi launches new solar-powered security camera with dual 3K cameras, 4G & AI tracking...
+2026-07-20 00:43:43.937 | INFO     | agent.analyzer:analyze_and_save:295 | 分析结果已回填至 opinions_cleaned id=34
+2026-07-20 00:44:17.853 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 00:44:17.854 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 3 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保存...
+2026-07-20 09:58:19.680 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 华为与沙特电信签署5.5G商用合同，助力中东数字化转型。...
+2026-07-20 09:58:19.686 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-20 09:58:19.687 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+华为与沙特电信签署5.5G商用合同，助力中东数字化转型。
+
+
+请严格按照系统提示中的 JSON 格式输出分析结果，不要包含 markdown 代码块标记，只输出纯 JSON。...
+2026-07-20 11:12:29.404 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-20 11:12:29.423 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 11:12:29.424 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 11:12**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 11:12）发布的信息。
+搜索...
+2026-07-20 11:12:32.736 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-20 11:12:32.739 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-20 11:12:32.739 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 小米澎程 SkyNomad N90、N70 SUV 官图释出!首搭增程式油电混动 REEV 技术
+小米汽车全新子品牌SkyNomad(澎程)N90、N70 SUV官图释出。这是小米首次进军增程式油电混...
+2026-07-20 11:12:32.742 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-20 11:12:32.743 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+小米澎程 SkyNomad N90、N70 SUV 官图释出!首搭增程式油电混动 REEV 技术
+小米汽车全新子品牌SkyNomad(澎程)N90、N70 SUV官图释出。这是...
+2026-07-20 11:12:34.334 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=35
+2026-07-20 11:12:34.339 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-20 11:12:34.339 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Xiaomi Sky Nomad | New EREV Line-Up Confirmed, Up To 505 Km Electric Range
+Xiaomi has confirmed the ...
+2026-07-20 11:12:34.340 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Xiaomi Sky Nomad | New EREV Line-Up Confirmed, Up To 505 Km Electric Range
+Xiaomi has co...
+2026-07-20 11:12:35.998 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=36
+2026-07-20 11:12:36.002 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-20 11:12:36.002 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Xiaomi EV Crosses 30,000 Deliveries Again in May as YU7 Dominates SUV Charts
+Xiaomi EV delivered ove...
+2026-07-20 11:12:36.002 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Xiaomi EV Crosses 30,000 Deliveries Again in May as YU7 Dominates SUV Charts
+Xiaomi EV d...
+2026-07-20 11:12:37.773 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=37
+2026-07-20 11:13:29.511 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-20 11:13:29.562 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-20 11:13:29.578 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-20 12:22:15.901 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:22:15.901 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 12:22**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 12:22）发布的信息。
+搜索...
+2026-07-20 12:37:00.975 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:37:00.976 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 12:37**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 12:37）发布的信息。
+搜索...
+2026-07-20 12:39:40.804 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:39:40.804 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 12:39:50.126 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:39:50.126 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 12:39:56.099 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:39:56.099 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 12:44:53.502 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:44:53.502 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 12:44**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 12:44）发布的信息。
+搜索...
+2026-07-20 12:49:14.098 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:49:14.098 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 12:49**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 12:49）发布的信息。
+搜索...
+2026-07-20 12:53:30.445 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:53:30.445 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 12:53**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 12:53）发布的信息。
+搜索...
+2026-07-20 12:54:58.879 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:54:58.880 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 12:57:24.928 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:57:24.928 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 12:57**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 12:57）发布的信息。
+搜索...
+2026-07-20 12:58:01.366 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 12:58:01.367 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 13:00:31.639 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:00:31.639 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 13:03:38.313 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:03:38.314 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 13:03**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 13:03）发布的信息。
+搜索...
+2026-07-20 13:06:20.317 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:06:20.318 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 13:06**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 13:06）发布的信息。
+搜索...
+2026-07-20 13:06:58.064 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:06:58.066 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 13:06**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 13:06）发布的信息。
+搜索...
+2026-07-20 13:12:07.492 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:12:07.492 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 13:12**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 13:12）发布的信息。
+搜索...
+2026-07-20 13:13:18.293 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:13:18.294 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**2026-07-13 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-20 13:16:44.344 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 13:16:44.344 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 13:16**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 13:16）发布的信息。
+搜索...
+2026-07-20 14:43:58.944 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 14:43:58.944 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 14:43**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 14:43）发布的信息。
+搜索...
+2026-07-20 14:45:00.460 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 14:45:00.461 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 14:45**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 14:45）发布的信息。
+搜索...
+2026-07-20 14:45:34.734 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 14:45:34.734 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 14:45**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 14:45）发布的信息。
+搜索...
+2026-07-20 14:45:47.387 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 14:45:47.388 | DEBUG    | agent.base:run:159 | 执行: 目标：**huawei** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 14:45**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 14:45）发布的信息...
+2026-07-20 14:55:03.525 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 14:55:03.525 | DEBUG    | agent.base:run:159 | 执行: 目标：**huawei** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 14:55**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 14:55）发布的信息...
+2026-07-20 14:57:05.959 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-20 14:57:05.962 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-20 14:57:05.962 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Представлен дверной замок Huawei за 2200 долларов: 2K-камера, экран, распознавание вен ладони и отде...
+2026-07-20 14:57:05.965 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-20 14:57:05.965 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Представлен дверной замок Huawei за 2200 долларов: 2K-камера, экран, распознавание вен л...
+2026-07-20 14:57:07.467 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=38
+2026-07-20 14:58:02.957 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-20 14:58:03.141 | INFO     | agent.reporter:generate:161 | 开始生成daily报告: 2026-07-20 00:00:00 ~ 2026-07-20 23:59:59
+2026-07-20 14:58:03.144 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 1 条舆情
+2026-07-20 14:58:03.146 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 5 条预警
+2026-07-20 14:58:03.146 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-20 14:58:03.152 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-20 14:58:03.152 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-20 00:00 ~ 2026-07-20 23:59
+
+## 数据统计摘要
+- 舆情总数: 1 条
+- ...
+2026-07-20 14:58:11.957 | INFO     | agent.reporter:_save_report:330 | 报告已写入数据库: id=31
+2026-07-20 14:58:11.959 | INFO     | agent.reporter:_save_to_file:365 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\daily\舆情日报_2026-07-20_20260720_145811.md
+2026-07-20 14:58:11.959 | INFO     | agent.reporter:generate:195 | 报告生成完成: 舆情日报 2026-07-20, 长度=1501 字符
+2026-07-20 14:58:11.974 | INFO     | agent.reporter:generate:161 | 开始生成weekly报告: 2026-07-20 00:00:00 ~ 2026-07-26 23:59:59
+2026-07-20 14:58:11.975 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 1 条舆情
+2026-07-20 14:58:11.977 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 5 条预警
+2026-07-20 14:58:11.977 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-20 14:58:11.985 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-20 14:58:11.985 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-20 ~ 2026-07-26（7 天）
+
+## 数据统计摘要
+- 舆情总数: 1 条
+- 情感分布: 正...
+2026-07-20 14:58:31.473 | INFO     | agent.reporter:_save_report:330 | 报告已写入数据库: id=32
+2026-07-20 14:58:31.474 | INFO     | agent.reporter:_save_to_file:365 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\weekly\舆情周报_2026-07-20_-_2026-07-26_20260720_145831.md
+2026-07-20 14:58:31.475 | INFO     | agent.reporter:generate:195 | 报告生成完成: 舆情周报 2026-07-20 ~ 2026-07-26, 长度=3352 字符
+2026-07-20 15:32:01.112 | INFO     | __main__:run_pipeline:779 | ============================================================
+2026-07-20 15:32:01.113 | INFO     | __main__:run_pipeline:780 | 流水线启动（4 线程并行模式）
+2026-07-20 15:32:01.113 | INFO     | __main__:run_pipeline:781 |   采集: ✅  分析: ✅  预警: ✅  报告: ✅
+2026-07-20 15:32:01.113 | INFO     | __main__:run_pipeline:785 |   轮询间隔: 60s  |  模式: 持续运行
+2026-07-20 15:32:01.113 | INFO     | __main__:run_pipeline:789 |   日志目录: logs/
+2026-07-20 15:32:01.113 | INFO     | __main__:run_pipeline:790 | ============================================================
+2026-07-20 15:32:01.114 | INFO     | __main__:_collector_loop:589 | [采集线程] 启动
+2026-07-20 15:32:01.115 | INFO     | __main__:_analyzer_loop:614 | [分析线程] 启动
+2026-07-20 15:32:01.115 | INFO     | __main__:run_collect_realtime:87 | [采集] 实时采集开始...
+2026-07-20 15:32:01.116 | INFO     | __main__:_alerter_loop:639 | [预警线程] 启动
+2026-07-20 15:32:01.116 | INFO     | __main__:_reporter_loop:662 | [报告线程] 启动
+2026-07-20 15:32:01.118 | INFO     | __main__:run_analyze_stage:150 | [分析] 检查待分析数据...
+2026-07-20 15:32:01.118 | INFO     | __main__:run_pipeline:819 | 已启动 4 个工作线程
+2026-07-20 15:32:01.118 | INFO     | __main__:run_alert_stage:225 | [预警] 检查待评估数据...
+2026-07-20 15:32:01.119 | INFO     | __main__:run_report_stage:474 | [报告] 检查是否需要生成...
+2026-07-20 15:32:12.089 | ERROR    | __main__:run_alert_stage:295 | [预警] 异常:
+Traceback (most recent call last):
+  File "C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\run_pipeline.py", line 228, in run_alert_stage
+    from agent.alerter import AlertAgent
+  File "C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\agent\alerter.py", line 34, in <module>
+    from agent.prompts.alerter_prompt import (
+  File "C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\agent\prompts\__init__.py", line 22, in <module>
+    from .analyzer_prompt import (
+  File "<frozen importlib._bootstrap>", line 1173, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 171, in __enter__
+  File "<frozen importlib._bootstrap>", line 116, in acquire
+_frozen_importlib._DeadlockError: deadlock detected by _ModuleLock('agent.prompts.analyzer_prompt') at 2031282824976
+
+2026-07-20 15:32:13.380 | DEBUG    | __main__:run_analyze_stage:160 | [分析] 无待分析数据
+2026-07-20 15:32:13.444 | DEBUG    | __main__:run_report_stage:518 | [报告] 补报扫描: 0日 0周 0月
+2026-07-20 15:32:13.444 | DEBUG    | __main__:run_report_stage:572 | [报告] 无需生成报告
+2026-07-20 15:32:14.418 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 15:32:14.418 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 15:32**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 15:32）发布的信息。
+搜索...
+2026-07-20 15:32:21.650 | INFO     | __main__:_signal_handler:59 | 收到信号 2，正在优雅退出...
+2026-07-20 15:32:21.651 | INFO     | __main__:_alerter_loop:657 | [预警线程] 已退出
+2026-07-20 15:32:21.651 | INFO     | __main__:_analyzer_loop:634 | [分析线程] 已退出
+2026-07-20 15:32:21.651 | INFO     | __main__:_reporter_loop:680 | [报告线程] 已退出
+2026-07-20 15:32:48.940 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-20 15:32:48.941 | DEBUG    | agent.base:run:159 | 执行: 目标：**华为** | 日期：2026-07-20 | 时间范围：**今天 00:00 至 15:32**
+
+⚠️ 严格只采集今日（2026-07-20 00:00 至 15:32）发布的信息。
+搜索...
+2026-07-20 20:42:23.149 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-20 20:42:37.363 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-20 20:42:37.402 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-20 20:42:37.408 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-20 20:42:37.408 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-20 20:42:42.346 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-20 20:43:44.568 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-20 20:43:44.569 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-20 20:43:44.569 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-20 20:43:44.569 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0

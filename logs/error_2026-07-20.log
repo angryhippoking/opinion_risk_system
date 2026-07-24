@@ -1,0 +1,13 @@
+2026-07-20 15:32:12.089 | __main__:run_alert_stage:295 | [预警] 异常:
+Traceback (most recent call last):
+  File "C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\run_pipeline.py", line 228, in run_alert_stage
+    from agent.alerter import AlertAgent
+  File "C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\agent\alerter.py", line 34, in <module>
+    from agent.prompts.alerter_prompt import (
+  File "C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\agent\prompts\__init__.py", line 22, in <module>
+    from .analyzer_prompt import (
+  File "<frozen importlib._bootstrap>", line 1173, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 171, in __enter__
+  File "<frozen importlib._bootstrap>", line 116, in acquire
+_frozen_importlib._DeadlockError: deadlock detected by _ModuleLock('agent.prompts.analyzer_prompt') at 2031282824976
+

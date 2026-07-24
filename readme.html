@@ -1,0 +1,190 @@
+<!doctype html>
+<html>
+<head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width initial-scale=1'>
+<title>舆情风险监测平台 — 项目说明</title>
+<style type='text/css'>html {overflow-x: initial !important;}:root { --bg-color:#ffffff; --text-color:#333333; --select-text-bg-color:#B5D6FC; --select-text-font-color:auto; --monospace:"Cascadia Code","Consolas","Courier",monospace; }
+html { font-size: 16px; background-color: var(--bg-color); color: var(--text-color); font-family: "Microsoft YaHei UI","Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0px; padding: 0px; height: auto; font-size: 1rem; line-height: 1.6; overflow-x: hidden; background: inherit; tab-size: 4; }
+#write { max-width: 900px; margin: 0px auto; padding: 30px 30px 100px; }
+h1 { font-size: 2.25em; line-height: 1.2; border-bottom: 2px solid #7aa2f7; padding-bottom: 0.3em; }
+h2 { font-size: 1.75em; line-height: 1.225; border-bottom: 1px solid #eee; padding-bottom: 0.3em; margin-top: 1.5em; }
+h3 { font-size: 1.5em; line-height: 1.43; margin-top: 1.4em; }
+h4 { font-size: 1.25em; margin-top: 1.3em; }
+p, blockquote, ul, ol, dl, table { margin: 0.8em 0px; }
+a { color: #7aa2f7; }
+code, pre, samp, tt { font-family: var(--monospace); }
+code { background-color: #f3f4f4; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; color: #e04040; }
+pre { background-color: #1e1e2a; color: #e2e2f0; padding: 16px; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { background: none; padding: 0; color: inherit; }
+table { border-collapse: collapse; width: 100%; }
+table tr { border-top: 1px solid #dfe2e5; }
+table tr:nth-child(2n) { background-color: #f8f8f8; }
+table tr th { font-weight: bold; border: 1px solid #dfe2e5; text-align: left; padding: 8px 13px; background: #1f2335; color: #7aa2f7; }
+table tr td { border: 1px solid #dfe2e5; padding: 8px 13px; }
+blockquote { border-left: 4px solid #7aa2f7; padding: 0px 15px; color: #777; }
+ul, ol { padding-left: 30px; }
+</style>
+</head>
+<body class='typora-export os-windows'>
+<div id='write' class='is-node'>
+
+<h1>🛰️ 舆情风险监测平台</h1>
+<p>基于 LangChain 的企业出海舆情风险监测与协同处置系统。LLM 驱动的智能采集 → 全维度分析 → 自动预警 → 报告生成，四阶段全自动流水线。</p>
+
+<h2>🏗️ 系统架构</h2>
+<pre><code>┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐
+│  Collector  │  │  Analyzer   │  │   Alerter   │  │  Reporter   │
+│  智能采集    │→│  全维度分析  │→│  规则预警    │→│  报告生成    │
+└─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘
+       ↑               ↑               ↑               ↑
+       └───────────────┴───────────────┴───────────────┘
+                    共享 SQLite 数据库
+                           ↓
+              ┌─────────────────────┐
+              │  FastAPI + WebSocket │
+              │   REST API 服务      │
+              └─────────────────────┘</code></pre>
+
+<h2>📁 项目结构</h2>
+<pre><code>opinion_risk_system/
+├── agent/                  🤖 LangChain Agent 框架
+│   ├── collector.py           智能采集 Agent（LLM 搜索策略）
+│   ├── analyzer.py            全维度分析（情感/风险/实体/摘要）
+│   ├── alerter.py             预警 Agent（红/橙/黄规则引擎）
+│   ├── reporter.py            报告生成（日报/周报/月报/专项）
+│   ├── base.py / llm.py       Agent 基类 / LLM 工厂
+│   ├── factory.py             Agent 工厂（5 种类型）
+│   ├── prompts/               提示词模板库
+│   ├── tools/                 15+ 内置工具
+│   ├── memory/                对话记忆 / 向量记忆
+│   ├── chains/                RAG 检索链 / 顺序链
+│   └── examples/              10+ 可运行示例
+│
+├── api/                    🌐 FastAPI 服务
+│   ├── app.py / websocket.py
+│   └── v1/                    dashboard/opinions/alerts/reports/sources
+│
+├── db/                     🗄️ 数据库层（SQLite 5 表）
+│   ├── models.py / crud.py / database.py
+│   └── run_db_gui.py          数据库管理 GUI
+│
+├── spider/                 🕷️ 爬虫基础设施
+│   ├── engines.py             FetchEngine（UA轮换、延迟、重试）
+│   ├── parsers.py             正文+时间提取、全语种检测
+│   ├── cleaner.py             清洗规则链（≥5字、语种不限）
+│   └── core/                  BaseSpider/DataCleaner（兼容层）
+│
+├── model/                  🧠 知识库 & Ollama
+│   ├── knowledge_base.py      ChromaDB 案例 RAG
+│   └── embeddings.py          Embedding 工厂
+│
+├── data/                   📊 数据（chroma/samples/sources.json）
+├── utils/                  🔧 配置/日志/辅助
+│
+├── run_pipeline.py         🚀 4 线程并行流水线
+├── main.py                 🌐 API 服务入口
+└── admin.py                🖥️ 统一后台管理 GUI</code></pre>
+
+<h2>🚀 快速开始</h2>
+
+<h3>1. 环境配置</h3>
+<pre><code>conda create -n opinion-risk python=3.11
+conda activate opinion-risk
+pip install -r requirements.txt</code></pre>
+
+<h3>2. 配置 .env</h3>
+<pre><code>DEEPSEEK_API_KEY=your-key-here
+DEFAULT_PROVIDER=deepseek</code></pre>
+
+<h3>3. 初始化数据库</h3>
+<pre><code>python -c "from db.database import init_db; init_db()"</code></pre>
+
+<h3>4. 启动系统</h3>
+<pre><code># 全自动流水线（采集→分析→预警→报告并行）
+python run_pipeline.py
+
+# 单次测试模式
+python run_pipeline.py --once
+
+# 指定目标公司
+python run_pipeline.py --company 比亚迪
+
+# 启动 API 服务（http://localhost:8000/docs）
+python main.py
+
+# 后台管理 GUI
+python admin.py</code></pre>
+
+<h2>🤖 核心 Agent</h2>
+<table>
+<tr><th>Agent</th><th>功能</th><th>关键能力</th></tr>
+<tr><td><strong>CollectorAgent</strong></td><td>智能采集</td><td>LLM搜索策略，批量并发抓取，实时/历史双模式，严格时间窗，循环续采至上限，海外舆情语种不限</td></tr>
+<tr><td><strong>AnalyzerAgent</strong></td><td>全维度分析</td><td>情感、风险分级、风险类型、实体提取、摘要、RAG 相似案例</td></tr>
+<tr><td><strong>AlertAgent</strong></td><td>自动预警</td><td>8 条规则引擎 + LLM 增强，红🟥橙🟧黄🟨三级</td></tr>
+<tr><td><strong>ReporterAgent</strong></td><td>报告生成</td><td>日末/周末/月末定时，按发布时间归属，日报/周报/月报/专项，Markdown+自动补报</td></tr>
+</table>
+
+<h2>📊 数据流</h2>
+<pre><code>CollectorAgent (LLM搜索+批量并发抓取)
+  → opinions_raw (published_at 真实发布时间)
+  → Cleaner (清洗，语种不限，≥5字) → opinions_cleaned
+  → AnalyzerAgent (分析) → sentiment/risk/entities/summary
+  → AlertAgent (预警) → alerts 表
+  → ReporterAgent (报告，按published_at归入日/周/月) → reports 表 + outputs/*.md
+  → API → Frontend</code></pre>
+
+<h2>🗄️ 数据库（SQLite 5 表）</h2>
+<table>
+<tr><th>表</th><th>说明</th><th>关键字段</th></tr>
+<tr><td>opinions_raw</td><td>原始舆情</td><td>source_name, url, title, content, lang</td></tr>
+<tr><td>opinions_cleaned</td><td>清洗+分析结果</td><td>text, sentiment_label, risk_level, risk_type, entities, summary</td></tr>
+<tr><td>alerts</td><td>预警记录</td><td>level(red/orange/yellow), rule, title, message, status</td></tr>
+<tr><td>reports</td><td>报告</td><td>type(daily/weekly/monthly/adhoc), content(Markdown)</td></tr>
+<tr><td>sources_status</td><td>信息源状态</td><td>name, status, articles_collected</td></tr>
+</table>
+
+<h2>🌐 API 路由</h2>
+<table>
+<tr><th>方法</th><th>路由</th><th>说明</th></tr>
+<tr><td>GET</td><td>/api/v1/dashboard/stats</td><td>仪表盘统计</td></tr>
+<tr><td>GET</td><td>/api/v1/opinions</td><td>舆情列表（分页+筛选）</td></tr>
+<tr><td>GET</td><td>/api/v1/opinions/{id}</td><td>舆情详情（含来源和预警）</td></tr>
+<tr><td>GET</td><td>/api/v1/alerts</td><td>预警列表</td></tr>
+<tr><td>POST</td><td>/api/v1/alerts/{id}/resolve</td><td>处置预警</td></tr>
+<tr><td>GET</td><td>/api/v1/reports</td><td>报告列表</td></tr>
+<tr><td>POST</td><td>/api/v1/reports/generate</td><td>生成报告</td></tr>
+<tr><td>GET</td><td>/api/v1/reports/{id}</td><td>报告详情（Markdown）</td></tr>
+<tr><td>GET</td><td>/api/v1/sources</td><td>信息源状态</td></tr>
+<tr><td>WS</td><td>/ws</td><td>实时推送</td></tr>
+</table>
+
+<h2>🔧 LLM Provider</h2>
+<table>
+<tr><th>Provider</th><th>类型</th><th>默认模型</th><th>配置</th></tr>
+<tr><td>deepseek</td><td>API</td><td>deepseek-chat</td><td>DEEPSEEK_API_KEY</td></tr>
+<tr><td>openai</td><td>API</td><td>gpt-4o</td><td>OPENAI_API_KEY</td></tr>
+<tr><td>ollama</td><td>本地</td><td>qwen2.5:7b</td><td>需本地 Ollama 服务</td></tr>
+</table>
+
+<h2>🖥️ GUI 面板</h2>
+<table>
+<tr><th>命令</th><th>功能</th></tr>
+<tr><td>python admin.py</td><td>统一后台（流水线+数据库+智能体）</td></tr>
+<tr><td>python run_pipeline_gui.py</td><td>流水线面板（采集/分析/预警/报告）</td></tr>
+<tr><td>python db/run_db_gui.py</td><td>数据库管理（查看/清理/导出）</td></tr>
+<tr><td>python agent/run_agent_gui.py</td><td>智能体管理（提示词/知识库/测试）</td></tr>
+</table>
+
+<h2>📖 更多文档</h2>
+<ul>
+<li><a href="agent/README.md">Agent 模块</a> — Agent 框架与业务 Agent 详解</li>
+<li><a href="api/README.md">API 服务</a> — REST API 与 WebSocket 文档</li>
+<li><a href="db/README.md">数据库</a> — 表结构与 CRUD 操作</li>
+<li><a href="data/README.md">数据目录</a> — 信息源配置与向量库说明</li>
+<li><a href="quickstart.html">快速安装指南</a> — 详细环境配置与安装步骤</li>
+</ul>
+
+</div>
+</body>
+</html>

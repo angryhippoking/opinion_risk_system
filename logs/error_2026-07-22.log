@@ -1,0 +1,4 @@
+2026-07-22 19:56:22.717 | agent.collector:historical_collect:497 | 历史采集失败: Recursion limit of 60 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT
+2026-07-22 20:25:05.358 | agent.collector:historical_collect:493 | 历史采集失败: Recursion limit of 100 reached without hitting a stop condition. You can increase the limit by setting the `recursion_limit` config key.
+For troubleshooting, visit: https://docs.langchain.com/oss/python/langgraph/errors/GRAPH_RECURSION_LIMIT

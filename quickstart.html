@@ -1,0 +1,224 @@
+<!doctype html>
+<html>
+<head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width initial-scale=1'>
+<title>舆情风险监测平台 — 快速安装指南</title>
+<style type='text/css'>html {overflow-x: initial !important;}:root { --bg-color:#ffffff; --text-color:#333333; --select-text-bg-color:#B5D6FC; --select-text-font-color:auto; --monospace:"Cascadia Code","Consolas","Courier",monospace; }
+html { font-size: 16px; background-color: var(--bg-color); color: var(--text-color); font-family: "Microsoft YaHei UI","Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0px; padding: 0px; height: auto; font-size: 1rem; line-height: 1.6; overflow-x: hidden; background: inherit; tab-size: 4; }
+#write { max-width: 900px; margin: 0px auto; padding: 30px 30px 100px; }
+h1 { font-size: 2.25em; line-height: 1.2; border-bottom: 2px solid #7aa2f7; padding-bottom: 0.3em; }
+h2 { font-size: 1.75em; line-height: 1.225; border-bottom: 1px solid #eee; padding-bottom: 0.3em; margin-top: 1.5em; }
+h3 { font-size: 1.5em; line-height: 1.43; margin-top: 1.4em; }
+h4 { font-size: 1.25em; margin-top: 1.3em; }
+h5 { font-size: 1.1em; margin-top: 1.2em; }
+p, blockquote, ul, ol, dl, table { margin: 0.8em 0px; }
+a { color: #7aa2f7; }
+code, pre, samp, tt { font-family: var(--monospace); }
+code { background-color: #f3f4f4; padding: 2px 6px; border-radius: 3px; font-size: 0.9em; color: #e04040; }
+pre { background-color: #1e1e2a; color: #e2e2f0; padding: 16px; border-radius: 8px; overflow-x: auto; line-height: 1.5; }
+pre code { background: none; padding: 0; color: inherit; }
+table { border-collapse: collapse; width: 100%; }
+table tr { border-top: 1px solid #dfe2e5; }
+table tr:nth-child(2n) { background-color: #f8f8f8; }
+table tr th { font-weight: bold; border: 1px solid #dfe2e5; text-align: left; padding: 8px 13px; background: #1f2335; color: #7aa2f7; }
+table tr td { border: 1px solid #dfe2e5; padding: 8px 13px; }
+blockquote { border-left: 4px solid #7aa2f7; padding: 0px 15px; color: #777; }
+ul, ol { padding-left: 30px; }
+img { max-width: 100%; }
+</style>
+</head>
+<body class='typora-export os-windows'>
+<div id='write' class='is-node'>
+
+<h1>🚀 快速安装指南</h1>
+<p>舆情风险监测平台 — 从零开始的环境搭建与启动指南。</p>
+
+<h2>一、设置虚拟环境</h2>
+
+<h3>1. 安装 Conda（若未安装）</h3>
+<ul>
+<li>下载地址：<a href="https://docs.conda.io/en/latest/miniconda.html">https://docs.conda.io/en/latest/miniconda.html</a>（Miniconda，推荐）</li>
+<li>Windows：双击安装包，勾选 "Add Miniconda3 to PATH"</li>
+<li>Mac/Linux：执行安装脚本，按提示完成</li>
+<li>验证安装：打开终端输入 <code>conda --version</code>，显示版本号则成功</li>
+</ul>
+
+<h3>2. 创建并激活 Conda 虚拟环境</h3>
+<pre><code># 创建虚拟环境，指定 Python 3.11
+conda create -n opinion-risk python=3.11
+
+# 激活虚拟环境
+# Windows:
+conda activate opinion-risk
+
+# Mac/Linux:
+conda activate opinion-risk</code></pre>
+<p>激活成功后，终端前缀会显示 <code>(opinion-risk)</code>。</p>
+
+<h2>二、下载项目并安装依赖</h2>
+
+<h3>1. 进入项目目录</h3>
+<pre><code>cd opinion_risk_system</code></pre>
+
+<h3>2. 安装依赖</h3>
+<p>推荐使用 <code>uv</code>（速度最快），也支持标准 <code>pip</code>：</p>
+
+<h4>方法 1：用 pip 安装（最通用）</h4>
+<pre><code># 基础安装
+pip install -r requirements.txt
+
+# 国内用户指定镜像加速（清华源）
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 其他镜像源（备选）
+# 阿里云: pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple/
+# 中科大: pip install -r requirements.txt -i https://pypi.mirrors.ustc.edu.cn/simple/</code></pre>
+
+<h4>方法 2：用 uv 安装（推荐，速度最快）</h4>
+<pre><code># 安装 uv（若未安装）
+pip install uv
+
+# 极速安装依赖（自动识别 Conda 环境的 Python）
+uv pip install -r requirements.txt</code></pre>
+
+<h2>三、配置环境变量</h2>
+<p>编辑项目根目录的 <code>.env</code> 文件，填入 API Key：</p>
+
+<pre><code># ============================================================
+# LLM Provider 配置（至少配置一个）
+# ============================================================
+
+# --- DeepSeek（推荐，默认）---
+DEEPSEEK_API_KEY=sk-your-deepseek-key-here
+DEEPSEEK_BASE_URL=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-chat
+
+# --- OpenAI ---
+OPENAI_API_KEY=sk-your-openai-key-here
+OPENAI_BASE_URL=https://api.openai.com/v1
+OPENAI_MODEL=gpt-4o
+
+# --- Ollama 本地模型 ---
+OLLAMA_BASE_URL=http://localhost:11434/v1
+OLLAMA_MODEL=qwen2.5:7b
+
+# --- 默认使用的 Provider ---
+DEFAULT_PROVIDER=deepseek
+# 可选: openai / deepseek / ollama</code></pre>
+
+<h3>各 API 密钥获取步骤</h3>
+
+<h4>DeepSeek API Key</h4>
+<ol>
+<li>访问 <a href="https://www.deepseek.com/">DeepSeek 开放平台</a></li>
+<li>注册并登录账号</li>
+<li>进入 "开发者中心" 或 "API 控制台"</li>
+<li>在 "API keys" 页面点击 "创建 API key"</li>
+<li>生成后复制并保存密钥</li>
+</ol>
+
+<h4>OpenAI API Key</h4>
+<ol>
+<li>访问 <a href="https://platform.openai.com/">OpenAI Platform</a></li>
+<li>注册并登录账号</li>
+<li>右上角头像 → "View API keys"</li>
+<li>点击 "Create new secret key"</li>
+<li>复制并保存（仅显示一次）</li>
+</ol>
+
+<h4>Ollama 本地模型</h4>
+<ol>
+<li>下载安装 <a href="https://ollama.com/">Ollama</a></li>
+<li>拉取模型：<code>ollama pull qwen2.5:7b</code></li>
+<li>验证：<code>ollama list</code></li>
+<li>.env 中设置 <code>DEFAULT_PROVIDER=ollama</code></li>
+</ol>
+
+<h2>四、初始化数据库</h2>
+<pre><code>python -c "from db.database import init_db; init_db()"</code></pre>
+<p>执行后会在 <code>data/</code> 目录下生成 <code>opinion_risk.db</code>。</p>
+
+<h2>五、初始化知识库（可选）</h2>
+<p>加载 12 条历史样本案例到 ChromaDB 向量库：</p>
+<pre><code>python -c "from model.knowledge_base import KnowledgeBase; KnowledgeBase().initialize(); print('知识库已就绪')"</code></pre>
+<p>或在 Agent Manager GUI 中：知识库 Tab → "🔄 重建向量库"。</p>
+
+<h2>六、运行说明</h2>
+
+<h3>启动方式一览</h3>
+<table>
+<tr><th>方式</th><th>命令</th><th>说明</th></tr>
+<tr><td>全自动流水线</td><td><code>python run_pipeline.py</code></td><td>4 线程并行：采集→分析→预警→报告（日报23:00/周报周日/月报1日）</td></tr>
+<tr><td>单次测试</td><td><code>python run_pipeline.py --once</code></td><td>各阶段强制跑一轮后退出</td></tr>
+<tr><td>历史采集</td><td><code>python run_pipeline.py --history</code></td><td>补采过去 7 天数据，循环续采至上限</td></tr>
+<tr><td>指定公司</td><td><code>python run_pipeline.py --company 比亚迪</code></td><td>指定目标公司</td></tr>
+<tr><td>API 服务</td><td><code>python main.py</code></td><td>http://localhost:8000</td></tr>
+<tr><td>API 文档</td><td><code>python main.py</code> 后访问</td><td>http://localhost:8000/docs</td></tr>
+<tr><td>后台 GUI</td><td><code>python admin.py</code></td><td>Tkinter 一站式管理面板</td></tr>
+<tr><td>Agent GUI</td><td><code>python agent/run_agent_gui.py</code></td><td>提示词/知识库/测试</td></tr>
+<tr><td>DB GUI</td><td><code>python db/run_db_gui.py</code></td><td>数据库可视化查看</td></tr>
+</table>
+
+<h3>流水线常用参数</h3>
+<pre><code># 基础运行（全部阶段开启）
+python run_pipeline.py
+
+# 跳过某阶段
+python run_pipeline.py --no-collect     # 跳过采集
+python run_pipeline.py --no-report      # 跳过报告
+
+# 调整轮询间隔
+python run_pipeline.py --interval 30    # 30秒轮询（默认60）
+
+# 历史采集
+python run_pipeline.py --history              # 采集过去7天
+python run_pipeline.py --history --history-days 14  # 采集过去14天
+python run_pipeline.py --history --history-max 30    # 最多30篇</code></pre>
+
+<h3>管理面板功能</h3>
+<table>
+<tr><th>Tab</th><th>功能</th></tr>
+<tr><td>🛰 流水线</td><td>实时/历史采集、批量分析、预警触发、报告生成，一站式操作</td></tr>
+<tr><td>🗄 数据库</td><td>5 张表数据查看、SQL 查询、数据导出</td></tr>
+<tr><td>🤖 智能体</td><td>提示词编辑、知识库管理、Agent 在线测试（采集支持流式输出+停止）</td></tr>
+</table>
+
+<h2>七、验证安装</h2>
+<p>以下各步均成功则安装完成：</p>
+
+<pre><code># 1. 检查数据库
+python db/view.py --stats
+
+# 2. 测试 Agent
+python -c "from agent import create_agent; a = create_agent('react'); print(a.run('你好，请用一句话介绍自己'))"
+
+# 3. 测试 API（需先启动 python main.py）
+curl http://localhost:8000/
+# → {"code":0,"message":"ok","data":{"service":"舆情风险监测平台","version":"1.0.0"}}
+
+# 4. 打开 API 文档
+# 浏览器访问 http://localhost:8000/docs</code></pre>
+
+<h2>📖 参考文档</h2>
+<ul>
+<li><a href="readme.html">项目说明</a> — 系统架构与功能概览</li>
+<li><a href="agent/README.md">Agent 模块</a> — Agent 框架详解与示例</li>
+<li><a href="api/README.md">API 服务</a> — 接口文档与 WebSocket</li>
+<li><a href="db/README.md">数据库</a> — 表结构与 CRUD 操作</li>
+<li><a href="data/README.md">数据目录</a> — 信息源与向量库</li>
+</ul>
+
+<h2>⚠️ 常见问题</h2>
+
+<p><strong>Q: pip install 时 cchardet 编译失败？</strong><br>A: Windows 下可能遇到编译问题，项目已使用 chardet 替代，忽略该错误即可。</p>
+
+<p><strong>Q: ChromaDB 报维度不匹配？</strong><br>A: 知识库会自动检测并重建。或者在 Agent GUI → 知识库 Tab → 手动 "重建向量库"。</p>
+
+<p><strong>Q: DuckDuckGo 搜索失败或采集慢？</strong><br>A: 可能被限制频率，等待几分钟后重试。采集速度取决于搜索结果数量，系统已使用并发批量抓取加速。</p>
+
+<p><strong>Q: Ollama 连接失败？</strong><br>A: 确保 Ollama 服务已启动（<code>ollama serve</code>），且 .env 中 <code>DEFAULT_PROVIDER=ollama</code>。</p>
+
+</div>
+</body>
+</html>

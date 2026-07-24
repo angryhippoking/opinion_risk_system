@@ -1,0 +1,754 @@
+2026-07-23 11:13:27.424 | INFO     | agent.collector:historical_collect:481 | 历史采集 [比亚迪] 2026-07-16 ~ 2026-07-23（上限 20 条，未达标将持续采集）
+2026-07-23 11:13:27.424 | INFO     | agent.tools.web_tools:_emit:69 | [collect] 🔄 第 1 轮续采（已存 0/20 条）
+2026-07-23 11:13:27.424 | INFO     | agent.collector:historical_collect:494 | 第 1 轮续采（已存 0/20）
+2026-07-23 11:13:27.434 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-23 11:13:27.434 | DEBUG    | agent.base:run:159 | 执行: 请执行一次【历史舆情补采】（第 1 轮）。
+
+- 目标关键词：比亚迪
+- 采集时间窗：2026-07-16 00:00 至 2026-07-23 00:00（往前数日到今日 0 点，只保存此窗口内发布...
+2026-07-23 11:13:30.401 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026 July news opinion」...
+2026-07-23 11:13:30.402 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 2026年7月 海外 新闻」...
+2026-07-23 11:13:30.404 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD review 2026 July global」...
+2026-07-23 11:13:30.407 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall complaint regulation 2026 July」...
+2026-07-23 11:13:40.763 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall complaint regulation 2026 July」→ 5 条候选
+2026-07-23 11:13:41.966 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026 July news opinion」→ 5 条候选
+2026-07-23 11:13:45.772 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 2026年7月 海外 新闻」→ 5 条候选
+2026-07-23 11:13:50.773 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD review 2026 July global」→ 5 条候选
+2026-07-23 11:13:53.231 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 5 个 URL（并发）
+2026-07-23 11:13:54.799 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://tech.yahoo.com/transportation/articles/byd-recalling-97-000-top-031358260.html: 403 Client Error: Forbidden for url: https://tech.yahoo.com/transportation/articles/byd-recalling-97-000-top-031358260.html，1.5s 后重试
+2026-07-23 11:13:59.917 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 2026 Europe sales factory」...
+2026-07-23 11:13:59.919 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月 海外工厂 监管」...
+2026-07-23 11:13:59.948 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026 July tariff EU investigation」...
+2026-07-23 11:14:10.009 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 2026 Europe sales factory」→ 5 条候选
+2026-07-23 11:14:15.085 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026 July tariff EU investigation」→ 5 条候选
+2026-07-23 11:14:20.052 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月 海外工厂 监管」→ 5 条候选
+2026-07-23 11:14:22.575 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 5 个 URL（并发）
+2026-07-23 11:14:23.687 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://finance.yahoo.com/video/european-car-sales-resume-rise-092103716.html: 403 Client Error: Forbidden for url: https://finance.yahoo.com/video/european-car-sales-resume-rise-092103716.html，1.5s 后重试
+2026-07-23 11:14:31.023 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.bbc.com/news/articles/cley0xn8e88o: HTTPSConnectionPool(host='www.bbc.com', port=443): Max retries exceeded with url: /news/articles/cley0xn8e88o (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bbc.com', port=443) at 0x23f86608810>, 'Connection to www.bbc.com timed out. (connect timeout=8)'))，1.5s 后重试
+2026-07-23 11:14:34.645 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD discussion Reddit July 2026」...
+2026-07-23 11:14:34.675 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 海外 2026年7月 巴西 工厂 下线」...
+2026-07-23 11:14:40.749 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD discussion Reddit July 2026」→ 5 条候选
+2026-07-23 11:14:44.766 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 海外 2026年7月 巴西 工厂 下线」→ 5 条候选
+2026-07-23 11:14:47.236 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 11:14:52.122 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Reddit July 2026 review experience」...
+2026-07-23 11:14:52.123 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Shark 6 review July 2026」...
+2026-07-23 11:15:03.446 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Reddit July 2026 review experience」→ 5 条候选
+2026-07-23 11:15:13.547 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: error sending request for url (https://www.startpage.com/) > operation timed out
+2026-07-23 11:15:16.152 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://www.reddit.com/r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_sea
+2026-07-23 11:15:26.863 | WARNING  | spider.engines:get:105 | 抓取失败 [1/2] https://www.reddit.com/r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_seal/: HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_seal/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.reddit.com', port=443) at 0x23f844bf390>, 'Connection to www.reddit.com timed out. (connect timeout=10)'))，1.5s 后重试
+2026-07-23 11:15:39.350 | WARNING  | spider.engines:get:105 | 抓取失败 [2/2] https://www.reddit.com/r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_seal/: HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_seal/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.reddit.com', port=443) at 0x23f8290c410>, 'Connection to www.reddit.com timed out. (connect timeout=10)'))，3.0s 后重试
+2026-07-23 11:15:42.351 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] ❌ 抓取失败: https://www.reddit.com/r/hybridcar/comments/1mrmany/my_4000_ 抓取失败（已重试 2 次）: https://www.reddit.com/r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_seal/ -> HTTPSConnectionPool(host='www.reddit.com', port=443): Max retries exceeded with url: /r/hybridcar/comments/1mrmany/my_4000_km_realworld_experience_with_the_byd_seal/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.reddit.com', port=443) at 0x23f8290c410>, 'Connection to www.reddit.com timed out. (connect timeout=10)'))
+2026-07-23 11:15:46.900 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月16日 7月17日 7月18日 7月19日 7月20日 7月21日 7月22日 新闻」...
+2026-07-23 11:15:46.902 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 16" OR "July 17" OR "July 18" OR "July 19" OR "July 20" OR "July 21" OR "July 22" 2026」...
+2026-07-23 11:15:58.138 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月16日 7月17日 7月18日 7月19日 7月20日 7月21日 7月22日 新闻」→ 5 条候选
+2026-07-23 11:16:08.382 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: error sending request for url (https://www.google.com/search?q=%22BYD%22+%22July+16%22+OR+%22July+17%22+OR+%22July+18%22+OR+%22July+19%22+OR+%22July+20%22+OR+%22July+21%22+OR+%22July+22%22+2026&filter=1&start=0&hl=wt-WT&lr=lang_wt&cr=countryWT) > operation timed out
+2026-07-23 11:16:10.611 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 18 19 20 21 22 2026 news electric vehicle」...
+2026-07-23 11:16:10.612 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月18日 7月19日 7月20日 7月21日 7月22日 2026」...
+2026-07-23 11:16:20.686 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 18 19 20 21 22 2026 news electric vehicle」→ 5 条候选
+2026-07-23 11:16:20.734 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月18日 7月19日 7月20日 7月21日 7月22日 2026」→ 5 条候选
+2026-07-23 11:16:22.182 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/
+2026-07-23 11:16:23.532 | WARNING  | spider.engines:get:105 | 抓取失败 [1/2] https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/: 403 Client Error: Forbidden for url: https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/，1.5s 后重试
+2026-07-23 11:16:26.084 | WARNING  | spider.engines:get:105 | 抓取失败 [2/2] https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/: 403 Client Error: Forbidden for url: https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/，3.0s 后重试
+2026-07-23 11:16:29.085 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] ❌ 抓取失败: https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-p 抓取失败（已重试 2 次）: https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/ -> 403 Client Error: Forbidden for url: https://www.drive.com.au/news/2026-byd-atto-2-electric-suv-poised-for-attractive-price-in-australia/
+2026-07-23 11:16:31.023 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026 July 16 17 18 19 20 21 22 news site:reuters.com OR site:bloomberg.com OR site:ft.com」...
+2026-07-23 11:16:31.053 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月 海外 评论 分析 论坛」...
+2026-07-23 11:16:47.282 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: error sending request for url (https://www.google.com/search?q=BYD+2026+July+16+17+18+19+20+21+22+news+site%3Areuters.com+OR+site%3Abloomberg.com+OR+site%3Aft.com&filter=1&start=0&hl=wt-WT&lr=lang_wt&cr=countryWT) > operation timed out
+2026-07-23 11:16:52.485 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: error sending request for url (https://www.google.com/search?q=BYD+2026%E5%B9%B47%E6%9C%88+%E6%B5%B7%E5%A4%96+%E8%AF%84%E8%AE%BA+%E5%88%86%E6%9E%90+%E8%AE%BA%E5%9D%9B&filter=1&start=0&hl=wt-WT&lr=lang_wt&cr=countryWT) > operation timed out
+2026-07-23 11:16:54.188 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026 July news」...
+2026-07-23 11:17:05.132 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026 July news」→ 5 条候选
+2026-07-23 11:17:06.951 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 2 个 URL（并发）
+2026-07-23 11:17:07.769 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.drive.com.au/news/byd-new-models-that-could-help-it-topple-toyota-in-australia/: 403 Client Error: Forbidden for url: https://www.drive.com.au/news/byd-new-models-that-could-help-it-topple-toyota-in-australia/，1.5s 后重试
+2026-07-23 11:17:15.217 | INFO     | agent.tools.web_tools:_emit:69 | [save] 🧪 [dry] BYD launches massive recruitment amid surging global demand
+2026-07-23 11:17:15.219 | INFO     | agent.tools.web_tools:_emit:69 | [save] 🧪 [dry] BYD Sealion 7 Premium review: Proof of the progress of Chine
+2026-07-23 11:17:15.220 | INFO     | agent.tools.web_tools:_emit:69 | [save] 🧪 [dry] 比亚迪巴西工厂迎来第10万辆新能源汽车下线
+2026-07-23 11:17:17.317 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 2026" review test drive」...
+2026-07-23 11:17:17.347 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 2026年7月 海外 销量 西班牙 巴西 泰国」...
+2026-07-23 11:17:18.558 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 2026年7月 海外 销量 西班牙 巴西 泰国」→ 5 条候选
+2026-07-23 11:17:23.541 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 2026" review test drive」→ 5 条候选
+2026-07-23 11:17:25.725 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 11:17:30.711 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-23 11:19:57.089 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-23 11:31:36.989 | INFO     | agent.collector:realtime_collect:442 | 实时采集 [比亚迪] 2026-07-23 00:00 ~ 11:31
+2026-07-23 11:31:36.998 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-23 11:31:36.998 | DEBUG    | agent.base:run:159 | 执行: 请执行一次【实时舆情采集】。
+
+- 目标关键词：比亚迪
+- 采集时间窗：2026-07-23 00:00 至 2026-07-23 11:31（今日 0 点到当前，只保存此窗口内发布的内容）
+- 目标...
+2026-07-23 11:31:40.654 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today 2026」...
+2026-07-23 11:31:40.662 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 最新消息 2026年7月」...
+2026-07-23 11:31:40.674 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD opinion review July 2026」...
+2026-07-23 11:31:40.680 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall complaint regulation 2026」...
+2026-07-23 11:31:42.831 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 最新消息 2026年7月」→ 10 条候选
+2026-07-23 11:31:57.244 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 11:32:02.689 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall complaint regulation 2026」→ 7 条候选
+2026-07-23 11:32:02.729 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: error sending request for url (https://yandex.com/search/site/?text=BYD+opinion+review+July+2026&web=1&searchid=4765304) > operation timed out
+2026-07-23 11:32:03.718 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today 2026」→ 10 条候选
+2026-07-23 11:32:05.943 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 最新」...
+2026-07-23 11:32:05.989 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 23 2026 news」...
+2026-07-23 11:32:06.006 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 海外 舆情 2026年7月」...
+2026-07-23 11:32:15.832 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 11:32:15.869 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 11:32:15.871 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:32:15.871 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 11:32:15.940 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 11:32:20.758 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 最新」→ 10 条候选
+2026-07-23 11:32:20.825 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:32:21.477 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-23 11:32:24.197 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: ConnectError: ConnectError('error sending request for url (https://search.yahoo.com/search;_ylt=WIqIhS8RK-3lQUtOBJFyDwHB;_ylu=Jaunlhu_OGo8o3bGmwKlpjir8ixu56Q3WBClTAZheGOIvRs?p=BYD+July+23+2026+news) > client error (Connect) > tls handshake eof')
+2026-07-23 11:32:27.417 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 海外 舆情 2026年7月」→ 10 条候选
+2026-07-23 11:32:30.319 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 10 个 URL（并发）
+2026-07-23 11:32:31.585 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.reuters.com/legal/litigation/shanghai-holds-compliance-guidance-meeting-with-automakers-including-tesla-byd-2026-07-22/: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/legal/litigation/shanghai-holds-compliance-guidance-meeting-with-automakers-including-tesla-byd-2026-07-22/，1.5s 后重试
+2026-07-23 11:32:33.417 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://finance.yahoo.com/quote/BYDDF/news/: 404 Client Error: Not Found for url: https://finance.yahoo.com/quote/BYDDF/news/，1.5s 后重试
+2026-07-23 11:32:34.165 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://youjia-pc.bdstatic.com/article/9585766774365826531.html: 401 Client Error: Unauthorized for url: https://youjia-pc.bdstatic.com/article/9585766774365826531.html，1.5s 后重试
+2026-07-23 11:32:38.484 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 10 个 URL（并发）
+2026-07-23 11:32:39.594 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.yoojia.com/article/9404948788528399697.html: 401 Client Error: Unauthorized for url: https://www.yoojia.com/article/9404948788528399697.html，1.5s 后重试
+2026-07-23 11:32:40.494 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://forcar.org/brand/byd/: 403 Client Error: Forbidden for url: https://forcar.org/brand/byd/，1.5s 后重试
+2026-07-23 11:32:45.071 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD today July 23 2026 latest」...
+2026-07-23 11:32:45.072 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 最新 新闻」...
+2026-07-23 11:32:45.074 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 株価 ニュース」...
+2026-07-23 11:32:47.261 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD today July 23 2026 latest」→ 10 条候选
+2026-07-23 11:32:47.439 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 最新 新闻」→ 10 条候选
+2026-07-23 11:32:49.851 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 株価 ニュース」→ 10 条候选
+2026-07-23 11:32:52.605 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 8 个 URL（并发）
+2026-07-23 11:33:00.353 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"July 23, 2026" BYD」...
+2026-07-23 11:33:00.355 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 ニュース リコール」...
+2026-07-23 11:33:02.182 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"July 23, 2026" BYD」→ 10 条候选
+2026-07-23 11:33:04.313 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 ニュース リコール」→ 10 条候选
+2026-07-23 11:33:06.386 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news "hours ago" OR "today" OR "just now" 2026」...
+2026-07-23 11:33:06.387 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 最新 今日 2026年7月23日」...
+2026-07-23 11:33:10.392 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news "hours ago" OR "today" OR "just now" 2026」→ 10 条候选
+2026-07-23 11:33:10.797 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 最新 今日 2026年7月23日」→ 10 条候选
+2026-07-23 11:33:12.570 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 11:33:13.660 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://aseannow.com/topic/1325395-byd-electric-bus-charges-thong-lo-roads-in-bangkok/: 403 Client Error: Forbidden for url: https://aseannow.com/topic/1325395-byd-electric-bus-charges-thong-lo-roads-in-bangkok/，1.5s 后重试
+2026-07-23 11:33:19.640 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD site:reuters.com July 23 2026」...
+2026-07-23 11:33:19.642 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD site:bloomberg.com July 23 2026」...
+2026-07-23 11:33:19.643 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 今天 最新消息」...
+2026-07-23 11:33:21.283 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 今天 最新消息」→ 10 条候选
+2026-07-23 11:33:21.433 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD site:reuters.com July 23 2026」→ 10 条候选
+2026-07-23 11:33:23.914 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD site:bloomberg.com July 23 2026」→ 10 条候选
+2026-07-23 11:33:26.185 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 2 个 URL（并发）
+2026-07-23 11:33:26.669 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.reuters.com/business/autos-transportation/byds-sales-rise-second-month-buoyed-by-exports-2026-07-01/: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/autos-transportation/byds-sales-rise-second-month-buoyed-by-exports-2026-07-01/，1.5s 后重试
+2026-07-23 11:33:26.693 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.bloomberg.com/news/articles/2026-07-16/china-s-insane-car-market-flooded-with-hundreds-of-new-models: 403 Client Error: Forbidden for url: https://www.bloomberg.com/news/articles/2026-07-16/china-s-insane-car-market-flooded-with-hundreds-of-new-models，1.5s 后重试
+2026-07-23 11:33:30.403 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD "hours ago" OR "分钟前" OR "刚刚" 2026」...
+2026-07-23 11:33:30.405 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD stock news today July 23 2026」...
+2026-07-23 11:33:33.145 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD stock news today July 23 2026」→ 10 条候选
+2026-07-23 11:33:37.002 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD "hours ago" OR "分钟前" OR "刚刚" 2026」→ 7 条候选
+2026-07-23 11:33:38.640 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 11:33:39.173 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/news-press-releases/: 403 Client Error: Forbidden for url: https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/news-press-releases/，1.5s 后重试
+2026-07-23 11:33:39.346 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.barrons.com/articles/byd-ev-stock-price-earnings-531ab6ea: 401 Client Error: HTTP Forbidden for url: https://www.barrons.com/articles/byd-ev-stock-price-earnings-531ab6ea，1.5s 后重试
+2026-07-23 11:33:42.647 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" OR "2026-07-23" news」...
+2026-07-23 11:33:42.648 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 最新 2026年7月23日 ニュース リリース」...
+2026-07-23 11:33:44.958 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 最新 2026年7月23日 ニュース リリース」→ 10 条候选
+2026-07-23 11:33:49.224 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" OR "2026-07-23" news」→ 10 条候选
+2026-07-23 11:33:53.763 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 最新 ニュース 自動車」...
+2026-07-23 11:33:53.765 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" site:nikkei.com 2026年7月」...
+2026-07-23 11:33:59.849 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 最新 ニュース 自動車」→ 10 条候选
+2026-07-23 11:34:00.440 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" site:nikkei.com 2026年7月」→ 6 条候选
+2026-07-23 11:34:02.463 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 11:34:09.903 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 11時 最新」...
+2026-07-23 11:34:09.904 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" site:scmp.com」...
+2026-07-23 11:34:13.249 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 11時 最新」→ 10 条候选
+2026-07-23 11:34:13.364 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" site:scmp.com」→ 10 条候选
+2026-07-23 11:34:15.253 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 2 个 URL（并发）
+2026-07-23 11:34:18.633 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "2026-07-23" OR "July 23, 2026" news electric」...
+2026-07-23 11:34:18.635 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 发布 公告 2026」...
+2026-07-23 11:34:24.528 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 发布 公告 2026」→ 10 条候选
+2026-07-23 11:34:24.582 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "2026-07-23" OR "July 23, 2026" news electric」→ 7 条候选
+2026-07-23 11:34:27.971 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://newsus.cgtn.com/news/2026-07-23/BYD-surpasses-100-000-cars-made-in-Brazil-factory-1P0dOC2EOg
+2026-07-23 11:34:31.721 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #111 BYD surpasses 100,000 cars made in Brazil factory
+2026-07-23 11:34:33.469 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Brazil 100,000 cars factory July 23 2026」...
+2026-07-23 11:34:33.470 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 巴西 10万辆 2026年7月23日」...
+2026-07-23 11:34:34.950 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 巴西 10万辆 2026年7月23日」→ 10 条候选
+2026-07-23 11:34:37.367 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Brazil 100,000 cars factory July 23 2026」→ 10 条候选
+2026-07-23 11:34:39.445 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 11:34:39.448 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 11:34:39.450 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Chinese carmaker BYD has announced a significant milestone in its overseas operations: 100,000 cars ...
+2026-07-23 11:34:39.452 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 11:34:39.454 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 11:34:39.454 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Chinese carmaker BYD has announced a significant milestone in its overseas operations: 1...
+2026-07-23 11:34:40.722 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=111
+2026-07-23 11:34:43.753 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news "3 hours ago" OR "4 hours ago" OR "5 hours ago" OR "6 hours ago" OR "7 hours ago" OR "8 hours ago" OR "9 hours ago" OR "10 hours ago" OR "11 hours ago"」...
+2026-07-23 11:34:45.334 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news "3 hours ago" OR "4 hours ago" OR "5 hours ago" OR "6 hours ago" OR "7 hours ago" OR "8 hours ago" OR "9 hours ago" OR "10 hours ago" OR "11 hours ago"」→ 10 条候选
+2026-07-23 11:34:46.820 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 最新 今天 2026年7月23日 新闻 快讯」...
+2026-07-23 11:34:52.572 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 最新 今天 2026年7月23日 新闻 快讯」→ 10 条候选
+2026-07-23 11:34:54.531 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://www.byd.com/cn/news
+2026-07-23 11:34:56.737 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://news.mydrivers.com/tag/biyadi.htm
+2026-07-23 11:35:00.248 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 最新 ニュース 比亚迪 今日」...
+2026-07-23 11:35:00.249 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" site:cnbc.com OR site:bbc.com OR site:theguardian.com」...
+2026-07-23 11:35:01.701 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 最新 ニュース 比亚迪 今日」→ 10 条候选
+2026-07-23 11:35:07.491 | INFO     | agent.tools.web_tools:_emit:69 | [search] ❌ 检索失败: ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%22BYD%22%20%22today%22%20site%3Acnbc.com%20OR%20site%3Abbc.com%20OR%20site%3Atheguardian.com) > client error (Connect) > tls handshake eof')
+2026-07-23 11:35:14.134 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news July 23 2026 CGTN Brazil 100000」...
+2026-07-23 11:35:18.461 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-23 11:35:19.404 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news July 23 2026 CGTN Brazil 100000」→ 10 条候选
+2026-07-23 11:35:26.240 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-23 11:35:28.533 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:35:28.533 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 3
+2026-07-23 11:35:28.533 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:35:28.534 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:35:28.534 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:35:28.534 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 11:35:28.534 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:35:28.534 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 11:41:50.604 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 11:41:54.174 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 11:41:54.205 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 11:41:54.472 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:41:54.501 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-23 11:42:13.435 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:42:13.435 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 3
+2026-07-23 11:42:13.436 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:42:13.436 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:42:13.436 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:42:13.437 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 11:42:13.437 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:42:13.437 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 11:42:23.945 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 11:42:23.992 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 11:42:24.295 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:42:24.312 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:42:24.313 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:42:24.329 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:42:29.298 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-23 11:48:20.216 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 3
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:48:20.217 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 11:48:20.323 | INFO     | api.app:lifespan:21 | 舆情风险监测平台 API 关闭
+2026-07-23 11:48:47.868 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 11:48:55.651 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 11:48:55.682 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 11:48:55.712 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:48:57.670 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-23 11:48:57.691 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:48:57.694 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 3
+2026-07-23 11:48:57.704 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 4
+2026-07-23 11:48:57.736 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 5
+2026-07-23 11:48:58.568 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:48:58.568 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 4
+2026-07-23 11:48:59.481 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 5
+2026-07-23 11:49:02.693 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 6
+2026-07-23 11:50:40.745 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:40.745 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 5
+2026-07-23 11:50:40.746 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:40.746 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 4
+2026-07-23 11:50:40.805 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:40.807 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 3
+2026-07-23 11:50:40.807 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:40.807 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:50:40.944 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:50:40.947 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:40.948 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:50:40.971 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 11:50:41.644 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:41.645 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 11:50:41.679 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:41.679 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 11:50:41.680 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:41.681 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 11:50:41.826 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 11:50:41.831 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:41.831 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 11:50:41.841 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 11:50:44.253 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 11:50:44.254 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 11:50:58.693 | INFO     | api.app:lifespan:21 | 舆情风险监测平台 API 关闭
+2026-07-23 20:36:38.451 | INFO     | agent.collector:realtime_collect:442 | 实时采集 [比亚迪] 2026-07-23 00:00 ~ 20:36
+2026-07-23 20:36:38.457 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:36:38.480 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-23 20:36:38.481 | DEBUG    | agent.base:run:159 | 执行: 请执行一次【实时舆情采集】。
+
+- 目标关键词：比亚迪
+- 采集时间窗：2026-07-23 00:00 至 2026-07-23 20:36（今日 0 点到当前，只保存此窗口内发布的内容）
+- 目标...
+2026-07-23 20:36:41.197 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today 2026」...
+2026-07-23 20:36:41.198 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 最新消息 2026年7月」...
+2026-07-23 20:36:41.198 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD opinion review July 2026」...
+2026-07-23 20:36:41.200 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall complaint regulation 2026」...
+2026-07-23 20:36:42.609 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD opinion review July 2026」→ 10 条候选
+2026-07-23 20:36:42.834 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today 2026」→ 10 条候选
+2026-07-23 20:36:44.289 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 最新消息 2026年7月」→ 10 条候选
+2026-07-23 20:36:44.690 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall complaint regulation 2026」→ 10 条候选
+2026-07-23 20:36:48.172 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 10 个 URL（并发）
+2026-07-23 20:36:48.482 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 20:36:53.862 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 23 2026 news」...
+2026-07-23 20:36:53.862 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 最新」...
+2026-07-23 20:36:53.863 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD stock today July 2026」...
+2026-07-23 20:36:54.902 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 最新」→ 10 条候选
+2026-07-23 20:36:55.353 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD stock today July 2026」→ 10 条候选
+2026-07-23 20:36:56.363 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 23 2026 news」→ 10 条候选
+2026-07-23 20:36:59.246 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 8 个 URL（并发）
+2026-07-23 20:36:59.665 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.investing.com/news/stock-market-news/why-did-byd-stock-tumble-to-a-near-2yr-low-today-93CH-4751732: 403 Client Error: Forbidden for url: https://www.investing.com/news/stock-market-news/why-did-byd-stock-tumble-to-a-near-2yr-low-today-93CH-4751732，1.5s 后重试
+2026-07-23 20:37:00.100 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://electriccars.einnews.com/news/byd: 403 Client Error: Forbidden for url: https://electriccars.einnews.com/news/byd，1.5s 后重试
+2026-07-23 20:37:03.973 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 23 2026 reddit」...
+2026-07-23 20:37:03.974 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 海外 2026年7月23日」...
+2026-07-23 20:37:03.977 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23" 2026」...
+2026-07-23 20:37:05.006 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 海外 2026年7月23日」→ 10 条候选
+2026-07-23 20:37:05.161 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 23 2026 reddit」→ 10 条候选
+2026-07-23 20:37:06.296 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23" 2026」→ 10 条候选
+2026-07-23 20:37:08.878 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 7 个 URL（并发）
+2026-07-23 20:37:26.973 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-17 11:50 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:37:26.974 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-19 14:34 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:37:26.977 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-20 21:51 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:37:26.978 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-22 14:18 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:37:26.979 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-20 08:33 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:37:29.418 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today "July 23, 2026"」...
+2026-07-23 20:37:29.432 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 最新消息」...
+2026-07-23 20:37:29.438 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD stock price July 23 2026」...
+2026-07-23 20:37:31.773 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 最新消息」→ 10 条候选
+2026-07-23 20:37:32.880 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD stock price July 23 2026」→ 10 条候选
+2026-07-23 20:37:33.227 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today "July 23, 2026"」→ 10 条候选
+2026-07-23 20:37:35.576 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 6 个 URL（并发）
+2026-07-23 20:37:36.028 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://electriccars.einnews.com/news/byd: 403 Client Error: Forbidden for url: https://electriccars.einnews.com/news/byd，1.5s 后重试
+2026-07-23 20:37:36.333 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/news-press-releases/: 403 Client Error: Forbidden for url: https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/news-press-releases/，1.5s 后重试
+2026-07-23 20:37:36.388 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-july-23-2026-12189548: 403 Client Error: Forbidden for url: https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-july-23-2026-12189548，1.5s 后重试
+2026-07-23 20:37:38.542 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://30rates.com/byd-hk: HTTPSConnectionPool(host='30rates.com', port=443): Max retries exceeded with url: /byd-hk (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))，1.5s 后重试
+2026-07-23 20:37:42.323 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" site:reuters.com July 2026」...
+2026-07-23 20:37:42.324 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 今日 7/23 股价 新闻」...
+2026-07-23 20:37:42.359 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" site:bloomberg.com 2026」...
+2026-07-23 20:37:44.363 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 今日 7/23 股价 新闻」→ 10 条候选
+2026-07-23 20:37:47.959 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" site:reuters.com July 2026」→ 7 条候选
+2026-07-23 20:37:48.208 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" site:bloomberg.com 2026」→ 6 条候选
+2026-07-23 20:37:50.652 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 20:37:51.238 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.reuters.com/business/autos-transportation/byds-sales-rise-second-month-buoyed-by-exports-2026-07-01/: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/autos-transportation/byds-sales-rise-second-month-buoyed-by-exports-2026-07-01/，1.5s 后重试
+2026-07-23 20:37:51.240 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.reuters.com/legal/litigation/shanghai-holds-compliance-guidance-meeting-with-automakers-including-tesla-byd-2026-07-22/: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/legal/litigation/shanghai-holds-compliance-guidance-meeting-with-automakers-including-tesla-byd-2026-07-22/，1.5s 后重试
+2026-07-23 20:37:51.288 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.reuters.com/business/autos-transportation/volkswagen-cuts-are-wake-up-call-european-industry-byd-advisor-says-2026-07-01/: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/business/autos-transportation/volkswagen-cuts-are-wake-up-call-european-industry-byd-advisor-says-2026-07-01/，1.5s 后重试
+2026-07-23 20:37:51.420 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://tradersunion.com/zh/news/financial-news/show/2213640-byd-slides-2-42percent-today-hits/: 403 Client Error: Forbidden for url: https://tradersunion.com/zh/news/financial-news/show/2213640-byd-slides-2-42percent-today-hits/，1.5s 后重试
+2026-07-23 20:37:55.076 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Da Tang 10000 deliveries July 23 2026」...
+2026-07-23 20:37:55.083 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 今日 新闻 2026年7月23日 股价」...
+2026-07-23 20:37:57.707 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 今日 新闻 2026年7月23日 股价」→ 10 条候选
+2026-07-23 20:37:58.791 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 20:37:58.970 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Da Tang 10000 deliveries July 23 2026」→ 10 条候选
+2026-07-23 20:38:01.020 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" site:cnbc.com July 2026」...
+2026-07-23 20:38:01.022 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today site:electrek.co」...
+2026-07-23 20:38:03.781 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 20:38:04.809 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" site:cnbc.com July 2026」→ 10 条候选
+2026-07-23 20:38:06.922 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today site:electrek.co」→ 6 条候选
+2026-07-23 20:38:09.023 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 大唐 第10000辆 交付 7月23日」...
+2026-07-23 20:38:09.023 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Hungary factory news July 23 2026」...
+2026-07-23 20:38:10.293 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 大唐 第10000辆 交付 7月23日」→ 10 条候选
+2026-07-23 20:38:13.623 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Hungary factory news July 23 2026」→ 10 条候选
+2026-07-23 20:38:16.024 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 6 个 URL（并发）
+2026-07-23 20:38:19.207 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" site:twitter.com July 23 2026」...
+2026-07-23 20:38:19.207 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 今日 7月23日 交付 大唐」...
+2026-07-23 20:38:20.654 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 今日 7月23日 交付 大唐」→ 10 条候选
+2026-07-23 20:38:20.938 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:38:20.938 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 20:38:20.939 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:38:20.939 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 20:38:24.480 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" site:twitter.com July 23 2026」→ 7 条候选
+2026-07-23 20:38:26.662 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 可可托海 交付 第10000辆」...
+2026-07-23 20:38:26.663 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 今日新闻 2026年7月23日 海外」...
+2026-07-23 20:38:28.141 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 今日新闻 2026年7月23日 海外」→ 10 条候选
+2026-07-23 20:38:28.259 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 可可托海 交付 第10000辆」→ 10 条候选
+2026-07-23 20:38:30.430 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" -twitter -tiktok」...
+2026-07-23 20:38:30.431 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 股价 资金流向」...
+2026-07-23 20:38:32.824 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 股价 资金流向」→ 10 条候选
+2026-07-23 20:38:36.068 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" -twitter -tiktok」→ 7 条候选
+2026-07-23 20:38:38.318 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" site:insideevs.com 2026」...
+2026-07-23 20:38:38.367 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today site:cnevpost.com」...
+2026-07-23 20:38:44.170 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today site:cnevpost.com」→ 10 条候选
+2026-07-23 20:38:44.637 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" site:insideevs.com 2026」→ 2 条候选
+2026-07-23 20:38:46.725 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" site:carnewschina.com July 23 2026」...
+2026-07-23 20:38:46.726 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 海外 巴西 匈牙利」...
+2026-07-23 20:38:48.359 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 海外 巴西 匈牙利」→ 10 条候选
+2026-07-23 20:38:53.026 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" site:carnewschina.com July 23 2026」→ 10 条候选
+2026-07-23 20:38:54.976 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23" 2026 news today」...
+2026-07-23 20:38:54.981 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7/23 2026 大唐 交付 可可托海 现场」...
+2026-07-23 20:38:58.070 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23" 2026 news today」→ 10 条候选
+2026-07-23 20:38:59.808 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7/23 2026 大唐 交付 可可托海 现场」→ 10 条候选
+2026-07-23 20:39:01.547 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 最新 海外 新闻」...
+2026-07-23 20:39:01.591 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" site:marketscreener.com 2026」...
+2026-07-23 20:39:06.142 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 最新 海外 新闻」→ 10 条候选
+2026-07-23 20:39:06.800 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" site:marketscreener.com 2026」→ 10 条候选
+2026-07-23 20:39:08.849 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 20:39:09.351 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-12615771/: 403 Client Error: Forbidden for url: https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-12615771/，1.5s 后重试
+2026-07-23 20:39:09.505 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/consensus/: 403 Client Error: Forbidden for url: https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/consensus/，1.5s 后重试
+2026-07-23 20:39:12.890 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:finance.yahoo.com」...
+2026-07-23 20:39:12.891 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 大唐 交付仪式 完成」...
+2026-07-23 20:39:18.237 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:finance.yahoo.com」→ 7 条候选
+2026-07-23 20:39:18.800 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 大唐 交付仪式 完成」→ 10 条候选
+2026-07-23 20:39:21.056 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 可可托海 交付 第10000辆 大唐 完成 2026年7月23日」...
+2026-07-23 20:39:21.058 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 7月23日 2026 股价 收盘」...
+2026-07-23 20:39:26.006 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 可可托海 交付 第10000辆 大唐 完成 2026年7月23日」→ 10 条候选
+2026-07-23 20:39:26.717 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 7月23日 2026 股价 收盘」→ 10 条候选
+2026-07-23 20:39:28.320 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://finance.sina.com.cn/realstock/company/sz002594/nc.shtml
+2026-07-23 20:39:31.544 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 新闻 海外 出口」...
+2026-07-23 20:39:31.592 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "today" site:theguardian.com 2026」...
+2026-07-23 20:39:34.445 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 新闻 海外 出口」→ 10 条候选
+2026-07-23 20:39:37.543 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "today" site:theguardian.com 2026」→ 4 条候选
+2026-07-23 20:39:39.652 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「site:byd.com 2026-07-23」...
+2026-07-23 20:39:39.653 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 最新 消息 海外 销量」...
+2026-07-23 20:39:41.161 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 最新 消息 海外 销量」→ 10 条候选
+2026-07-23 20:39:45.214 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「site:byd.com 2026-07-23」→ 10 条候选
+2026-07-23 20:39:46.920 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://nev.ofweek.com/2026-07/ART-71008-8420-30695461.html
+2026-07-23 20:39:50.445 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:reuters.com」...
+2026-07-23 20:39:50.445 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 今日 股价 港股」...
+2026-07-23 20:39:54.042 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 今日 股价 港股」→ 10 条候选
+2026-07-23 20:39:56.042 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:reuters.com」→ 2 条候选
+2026-07-23 20:39:58.012 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://www.futunn.com/hk/stock/01211-HK
+2026-07-23 20:40:00.725 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「崔东树 比亚迪 7月23日 2026」...
+2026-07-23 20:40:00.726 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 海外 新闻 匈牙利 工厂」...
+2026-07-23 20:40:01.857 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「崔东树 比亚迪 7月23日 2026」→ 10 条候选
+2026-07-23 20:40:04.516 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 海外 新闻 匈牙利 工厂」→ 10 条候选
+2026-07-23 20:40:06.441 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 20:40:10.686 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-23 20:40 晚于时间窗终点 2026-07-23 20:36，已拒绝
+2026-07-23 20:40:12.964 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 上午 新闻」...
+2026-07-23 20:40:12.965 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:finance.yahoo.com news」...
+2026-07-23 20:40:16.217 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 上午 新闻」→ 10 条候选
+2026-07-23 20:40:17.706 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:finance.yahoo.com news」→ 1 条候选
+2026-07-23 20:40:19.609 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 今日 7月23日 2026 大唐 交付 可可托海 完成」...
+2026-07-23 20:40:19.610 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:bloomberg.com」...
+2026-07-23 20:40:21.156 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 今日 7月23日 2026 大唐 交付 可可托海 完成」→ 10 条候选
+2026-07-23 20:40:24.951 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:bloomberg.com」→ 4 条候选
+2026-07-23 20:40:26.956 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" site:bloomberg.com 2026-07-23」...
+2026-07-23 20:40:26.957 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 大唐EV 交付 第10000台 完成 现场」...
+2026-07-23 20:40:28.420 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 大唐EV 交付 第10000台 完成 现场」→ 10 条候选
+2026-07-23 20:40:31.775 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" site:bloomberg.com 2026-07-23」→ 8 条候选
+2026-07-23 20:40:33.818 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:bloomberg.com Europe car sales」...
+2026-07-23 20:40:33.819 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 新闻 上午 发布」...
+2026-07-23 20:40:35.080 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 新闻 上午 发布」→ 10 条候选
+2026-07-23 20:40:39.421 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:bloomberg.com Europe car sales」→ 1 条候选
+2026-07-23 20:40:41.222 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 20:40:53.960 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #112 比亚迪获2026年上半年新能源客车出口冠军
+2026-07-23 20:40:53.975 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #113 2027款比亚迪海豹06预告图发布：B级满配轿跑
+2026-07-23 20:40:54.152 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #114 比亚迪2025年度A股派现约32.64亿元 7月31日除权除息
+2026-07-23 20:40:56.202 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 海豹06 预告图 发布」...
+2026-07-23 20:40:56.203 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 财富中国500强」...
+2026-07-23 20:40:59.914 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 海豹06 预告图 发布」→ 10 条候选
+2026-07-23 20:41:00.318 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 财富中国500强」→ 10 条候选
+2026-07-23 20:41:02.570 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 20:41:10.127 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #115 2027款比亚迪海豹06官图发布 搭载激光雷达
+2026-07-23 20:41:10.168 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #116 B级满配轿跑！2027款比亚迪海豹06预告图发布：颜值大改
+2026-07-23 20:41:10.233 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #117 2027款比亚迪海豹06海报曝光：搭载激光雷达，定位B级满配轿跑
+2026-07-23 20:41:12.232 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 秦MAX 官图」...
+2026-07-23 20:41:12.235 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 巴西 工厂 第10万辆」...
+2026-07-23 20:41:14.057 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 巴西 工厂 第10万辆」→ 10 条候选
+2026-07-23 20:41:15.174 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 秦MAX 官图」→ 10 条候选
+2026-07-23 20:41:17.168 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 方程豹 钛7 20万台」...
+2026-07-23 20:41:17.169 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 欧洲 销量 上半年」...
+2026-07-23 20:41:18.722 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 欧洲 销量 上半年」→ 10 条候选
+2026-07-23 20:41:20.787 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 方程豹 钛7 20万台」→ 10 条候选
+2026-07-23 20:41:23.053 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 上半年 自主五强 销量 排行」...
+2026-07-23 20:41:23.054 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23" 2026 Europe car sales」...
+2026-07-23 20:41:24.574 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 上半年 自主五强 销量 排行」→ 10 条候选
+2026-07-23 20:41:27.050 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23" 2026 Europe car sales」→ 10 条候选
+2026-07-23 20:41:28.631 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://nev.ofweek.com/2026-07/ART-71008-8110-30695437.html
+2026-07-23 20:41:31.745 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 李云飞 工信部 点赞」...
+2026-07-23 20:41:31.746 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 泰国 交付 王传福」...
+2026-07-23 20:41:34.327 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 泰国 交付 王传福」→ 10 条候选
+2026-07-23 20:41:36.179 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 李云飞 工信部 点赞」→ 10 条候选
+2026-07-23 20:41:38.337 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 海豹06 官图 发布 张卓」...
+2026-07-23 20:41:38.387 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:electrek.co」...
+2026-07-23 20:41:39.456 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 海豹06 官图 发布 张卓」→ 10 条候选
+2026-07-23 20:41:41.829 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 20:41:41.832 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:41:41.832 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 近日,中国客车信息网发布2026上半年新能源客车出口统计数据,比亚迪以2233辆出口量位居榜首,市场份额达22.15%,是上半年行业唯一出口量突破两千台的企业。比亚迪已连续三年斩获新能源客车年度出口冠...
+2026-07-23 20:41:41.836 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 20:41:41.837 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+近日,中国客车信息网发布2026上半年新能源客车出口统计数据,比亚迪以2233辆出口量位居榜首,市场份额达22.15%,是上半年行业唯一出口量突破两千台的企业。比亚迪已连续三年...
+2026-07-23 20:41:43.150 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:electrek.co」→ 1 条候选
+2026-07-23 20:41:43.301 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=112
+2026-07-23 20:41:43.305 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:41:43.305 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 快科技7月23日消息,2027款比亚迪海豹06预告图正式发布,新车定位于B级满配轿跑,外观设计迎来大幅革新。新车外观改动集中在车头,彻底舍弃旧款大面积前中网,采用新能源车主流的简约封闭式设计。比亚迪海...
+2026-07-23 20:41:43.305 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+快科技7月23日消息,2027款比亚迪海豹06预告图正式发布,新车定位于B级满配轿跑,外观设计迎来大幅革新。新车外观改动集中在车头,彻底舍弃旧款大面积前中网,采用新能源车主流的...
+2026-07-23 20:41:44.586 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=113
+2026-07-23 20:41:44.591 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:41:44.591 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,比亚迪股份有限公司发布2025年度利润分配实施公告。该方案已获2026年6月9日股东会审议通过,将向全体股东每10股派发现金红利3.58元,不送红股、不转增。本次利润分配以公司总股本91....
+2026-07-23 20:41:44.591 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,比亚迪股份有限公司发布2025年度利润分配实施公告。该方案已获2026年6月9日股东会审议通过,将向全体股东每10股派发现金红利3.58元,不送红股、不转增。本次利...
+2026-07-23 20:41:45.473 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 海豹06 太平洋汽车 知乎」...
+2026-07-23 20:41:45.474 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 海外 新闻 欧洲 销量」...
+2026-07-23 20:41:46.144 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=114
+2026-07-23 20:41:46.150 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:41:46.150 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,比亚迪汽车海洋网销售事业部总经理张卓发布了一组2027款比亚迪海豹06的官图。新车定位"B级满配轿跑",车顶搭载激光雷达,智能驾驶辅助能力将更加出众。新车前脸变得更为简洁,采用封闭式设计,...
+2026-07-23 20:41:46.150 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,比亚迪汽车海洋网销售事业部总经理张卓发布了一组2027款比亚迪海豹06的官图。新车定位"B级满配轿跑",车顶搭载激光雷达,智能驾驶辅助能力将更加出众。新车前脸变得更...
+2026-07-23 20:41:46.625 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 海外 新闻 欧洲 销量」→ 10 条候选
+2026-07-23 20:41:47.475 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=115
+2026-07-23 20:41:47.477 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:41:47.477 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,2027款比亚迪海豹06预告图正式发布,新车定位于B级满配轿跑,外观设计迎来大幅革新。新车彻底舍弃旧款大面积前中网,采用新能源车主流的简约封闭式设计。车顶预留激光雷达安装位,预示新车高阶智...
+2026-07-23 20:41:47.478 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,2027款比亚迪海豹06预告图正式发布,新车定位于B级满配轿跑,外观设计迎来大幅革新。新车彻底舍弃旧款大面积前中网,采用新能源车主流的简约封闭式设计。车顶预留激光雷...
+2026-07-23 20:41:47.527 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 海豹06 太平洋汽车 知乎」→ 10 条候选
+2026-07-23 20:41:48.631 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=116
+2026-07-23 20:41:48.634 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:41:48.634 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,比亚迪汽车海洋网销售事业部总经理张卓发布一组2027款比亚迪海豹06海报,定位"B级满配轿跑",车顶搭载激光雷达。新款海豹06 EV整体设计基本延续在售车型,前脸变得更为简洁,车尾采用贯穿...
+2026-07-23 20:41:48.634 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,比亚迪汽车海洋网销售事业部总经理张卓发布一组2027款比亚迪海豹06海报,定位"B级满配轿跑",车顶搭载激光雷达。新款海豹06 EV整体设计基本延续在售车型,前脸变...
+2026-07-23 20:41:49.901 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://finance.sina.com.cn/wm/2026-07-23/doc-iniivazc5271382.shtml
+2026-07-23 20:41:50.097 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=117
+2026-07-23 20:41:54.305 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #118 比亚迪新车，今天正式公布
+2026-07-23 20:41:56.559 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 王朝网 新车 公布」...
+2026-07-23 20:41:56.561 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:wsj.com」...
+2026-07-23 20:42:01.994 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:wsj.com」→ 1 条候选
+2026-07-23 20:42:02.801 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 王朝网 新车 公布」→ 10 条候选
+2026-07-23 20:42:05.173 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 海豹06 搜狐 IT之家 发布」...
+2026-07-23 20:42:05.174 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 客车 出口 冠军」...
+2026-07-23 20:42:06.473 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 客车 出口 冠军」→ 10 条候选
+2026-07-23 20:42:08.173 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 海豹06 搜狐 IT之家 发布」→ 10 条候选
+2026-07-23 20:42:09.900 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] https://www.sohu.com/a/1053849138_114760
+2026-07-23 20:42:13.827 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #119 2027款比亚迪海豹06海报曝光，定位B级满配轿跑
+2026-07-23 20:42:15.961 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 客车 出口 冠军 中国客车网」...
+2026-07-23 20:42:15.961 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 利润分配 派现」...
+2026-07-23 20:42:19.069 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 利润分配 派现」→ 10 条候选
+2026-07-23 20:42:19.440 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 客车 出口 冠军 中国客车网」→ 10 条候选
+2026-07-23 20:42:21.438 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 20:42:28.605 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #121 比亚迪2025年全年每10股派3.58元 股权登记日为2026年7月30日
+2026-07-23 20:42:28.663 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #120 比亚迪：2025年度利润分配方案实施 A股派现约32.64亿元
+2026-07-23 20:42:28.728 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #122 喜报！比亚迪获2026年上半年新能源客车出口冠军！
+2026-07-23 20:42:31.029 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 海豹06 太平洋汽车 知乎 预告图」...
+2026-07-23 20:42:31.074 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" site:autohome.com.cn」...
+2026-07-23 20:42:36.094 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 海豹06 太平洋汽车 知乎 预告图」→ 10 条候选
+2026-07-23 20:42:37.024 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" site:autohome.com.cn」→ 1 条候选
+2026-07-23 20:42:39.824 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 海豹06 汽车之家 预告图 发布」...
+2026-07-23 20:42:39.825 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 今日 快讯 新闻 汇总」...
+2026-07-23 20:42:41.922 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:42:41.960 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:42:42.015 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:42:42.036 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:42:42.058 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:42:42.085 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:42:42.732 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 今日 快讯 新闻 汇总」→ 10 条候选
+2026-07-23 20:42:44.079 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 海豹06 汽车之家 预告图 发布」→ 10 条候选
+2026-07-23 20:42:45.920 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 2 个 URL（并发）
+2026-07-23 20:42:46.468 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://zhuanlan.zhihu.com/p/2063665130638939455: 403 Client Error: Forbidden for url: https://zhuanlan.zhihu.com/p/2063665130638939455，1.5s 后重试
+2026-07-23 20:42:50.555 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 20:42:50.556 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:42:50.556 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 比亚迪今天公布了2027款海豹06的相关信息,并发布车型预告图。新车定位为"B级满配轿跑"。新款海豹06整体设计延续海洋网风格,车顶出现激光雷达,高阶智驾能力大概率会下放。车身尺寸为4870/1890...
+2026-07-23 20:42:50.557 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 20:42:50.557 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+比亚迪今天公布了2027款海豹06的相关信息,并发布车型预告图。新车定位为"B级满配轿跑"。新款海豹06整体设计延续海洋网风格,车顶出现激光雷达,高阶智驾能力大概率会下放。车身...
+2026-07-23 20:42:51.205 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⛔ 本轮已达硬上限，拒绝入库: 2027款比亚迪海豹06预告图 外观迎来焕新 即将登场
+2026-07-23 20:42:51.764 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=118
+2026-07-23 20:42:51.769 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:42:51.769 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,比亚迪汽车海洋网销售事业部总经理张卓发布一组2027款比亚迪海豹06海报,定位"B级满配轿跑",车顶搭载激光雷达。新款海豹06 EV整体设计基本延续在售车型,前脸变得更为简洁,车尾采用贯穿...
+2026-07-23 20:42:51.769 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,比亚迪汽车海洋网销售事业部总经理张卓发布一组2027款比亚迪海豹06海报,定位"B级满配轿跑",车顶搭载激光雷达。新款海豹06 EV整体设计基本延续在售车型,前脸变...
+2026-07-23 20:42:53.038 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=119
+2026-07-23 20:42:53.039 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:42:53.039 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 比亚迪发布2025年全年权益分配实施方案:以总股本543379.76万股为基数,向全体股东每10股派发现金红利人民币3.58元,合计派发现金红利人民币19.45亿元,不送红股,不进行资本公积转增股本。...
+2026-07-23 20:42:53.039 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+比亚迪发布2025年全年权益分配实施方案:以总股本543379.76万股为基数,向全体股东每10股派发现金红利人民币3.58元,合计派发现金红利人民币19.45亿元,不送红股,...
+2026-07-23 20:42:54.112 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=120
+2026-07-23 20:42:54.113 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:42:54.113 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 比亚迪公告称,2025年度利润分配方案已获2026年6月9日股东会审议通过。以总股本91.17亿股为基数,向全体股东每10股派现金红利3.58元(含税),现金红利总额约32.64亿元,不送红股、不转增...
+2026-07-23 20:42:54.113 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+比亚迪公告称,2025年度利润分配方案已获2026年6月9日股东会审议通过。以总股本91.17亿股为基数,向全体股东每10股派现金红利3.58元(含税),现金红利总额约32.6...
+2026-07-23 20:42:55.299 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=121
+2026-07-23 20:42:55.301 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:42:55.301 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 中国客车网2026年7月23日消息,在2026上半年新能源客车出口统计数据中,比亚迪以2233辆出口量位居榜首,市场份额达22.15%,是上半年行业唯一出口量突破两千台的企业。比亚迪已连续三年斩获新能...
+2026-07-23 20:42:55.301 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+中国客车网2026年7月23日消息,在2026上半年新能源客车出口统计数据中,比亚迪以2233辆出口量位居榜首,市场份额达22.15%,是上半年行业唯一出口量突破两千台的企业。...
+2026-07-23 20:42:56.540 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=122
+2026-07-23 20:43:42.696 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:43:42.740 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:43:42.764 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:43:42.787 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:43:42.805 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:43:53.857 | INFO     | agent.collector:realtime_collect:442 | 实时采集 [比亚迪] 2026-07-23 00:00 ~ 20:43
+2026-07-23 20:43:53.869 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-23 20:43:53.869 | DEBUG    | agent.base:run:159 | 执行: 请执行一次【实时舆情采集】。
+
+- 目标关键词：比亚迪
+- 采集时间窗：2026-07-23 00:00 至 2026-07-23 20:43（今日 0 点到当前，只保存此窗口内发布的内容）
+- 目标...
+2026-07-23 20:43:56.252 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026 news today」...
+2026-07-23 20:43:56.256 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 最新 消息 2026年7月」...
+2026-07-23 20:43:56.258 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD electric vehicle July 2026」...
+2026-07-23 20:43:56.301 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD opinion review 2026」...
+2026-07-23 20:43:58.402 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD opinion review 2026」→ 10 条候选
+2026-07-23 20:43:58.561 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD electric vehicle July 2026」→ 10 条候选
+2026-07-23 20:44:01.792 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026 news today」→ 10 条候选
+2026-07-23 20:44:02.264 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 最新 消息 2026年7月」→ 10 条候选
+2026-07-23 20:44:04.469 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 23 2026 news」...
+2026-07-23 20:44:04.528 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 最新」...
+2026-07-23 20:44:04.530 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD stock price July 23 2026」...
+2026-07-23 20:44:04.532 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD recall regulation complaint 2026」...
+2026-07-23 20:44:06.128 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD recall regulation complaint 2026」→ 10 条候选
+2026-07-23 20:44:07.144 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD stock price July 23 2026」→ 10 条候选
+2026-07-23 20:44:07.405 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 23 2026 news」→ 10 条候选
+2026-07-23 20:44:08.322 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 最新」→ 10 条候选
+2026-07-23 20:44:11.007 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 10 个 URL（并发）
+2026-07-23 20:44:15.945 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"July 23, 2026" BYD」...
+2026-07-23 20:44:15.946 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"7月23日" 比亚迪 2026」...
+2026-07-23 20:44:15.946 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news today 23 July 2026」...
+2026-07-23 20:44:17.391 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"July 23, 2026" BYD」→ 10 条候选
+2026-07-23 20:44:18.722 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news today 23 July 2026」→ 10 条候选
+2026-07-23 20:44:21.145 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"7月23日" 比亚迪 2026」→ 10 条候选
+2026-07-23 20:44:22.756 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 5 个 URL（并发）
+2026-07-23 20:44:23.381 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://electriccars.einnews.com/news/byd: 403 Client Error: Forbidden for url: https://electriccars.einnews.com/news/byd，1.5s 后重试
+2026-07-23 20:44:27.673 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 比亚迪 7月23日 2026 新闻 最新消息」...
+2026-07-23 20:44:27.717 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Pakistan assembly plant July 23 2026」...
+2026-07-23 20:44:27.737 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026 7月 海外 市场 销量」...
+2026-07-23 20:44:29.249 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026 7月 海外 市场 销量」→ 10 条候选
+2026-07-23 20:44:30.244 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 比亚迪 7月23日 2026 新闻 最新消息」→ 10 条候选
+2026-07-23 20:44:32.972 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Pakistan assembly plant July 23 2026」→ 10 条候选
+2026-07-23 20:44:35.072 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 4 个 URL（并发）
+2026-07-23 20:44:57.489 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-01 21:18 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:44:57.522 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-11 02:43 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:44:57.530 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-20 15:59 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:44:57.532 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-20 20:59 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:44:57.586 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #123 BYD $150mn Pakistan plant in 'final stages', first local EV 
+2026-07-23 20:44:57.587 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-22 16:00 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:44:57.588 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 时间窗拦截: 发布时间 2026-07-20 21:51 早于时间窗起点 2026-07-23 00:00，已拒绝
+2026-07-23 20:44:57.588 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 当日去重拦截: https://news.mydrivers.com/tag/biyadi.htm
+2026-07-23 20:44:57.701 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #125 Automotive News – July 2026: BYD Sime Motors Launches BYD Ce
+2026-07-23 20:44:57.738 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 20:44:57.738 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #124 比亚迪将自明年起在巴基斯坦组装电动车
+2026-07-23 20:44:57.740 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:44:57.740 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Chinese auto giant BYD's Pakistan venture said its $150 million assembly plant in Gharo, Sindh, is i...
+2026-07-23 20:44:57.742 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 20:44:57.742 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Chinese auto giant BYD's Pakistan venture said its $150 million assembly plant in Gharo,...
+2026-07-23 20:44:59.423 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=123
+2026-07-23 20:44:59.473 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 20:44:59.479 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:44:59.479 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 据路透社报道,7月23日,中国电动汽车制造商比亚迪的一位高管表示,该公司计划于2026年7月或8月推出首款在巴基斯坦组装的汽车,以满足该地区对纯电动汽车和插电式混合动力汽车日益增长的需求。比亚迪巴基斯...
+2026-07-23 20:44:59.484 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 20:44:59.484 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+据路透社报道,7月23日,中国电动汽车制造商比亚迪的一位高管表示,该公司计划于2026年7月或8月推出首款在巴基斯坦组装的汽车,以满足该地区对纯电动汽车和插电式混合动力汽车日益...
+2026-07-23 20:45:00.084 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD today July 23 2026 latest」...
+2026-07-23 20:45:00.085 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"比亚迪" "7月23日" site:sina.com.cn」...
+2026-07-23 20:45:00.113 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD 2026年7月23日 股价 公告」...
+2026-07-23 20:45:00.988 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=124
+2026-07-23 20:45:00.989 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:45:00.990 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): BYD Sime Motors, the official distributor of BYD cars in Malaysia, has launched BYD Certified, the c...
+2026-07-23 20:45:00.990 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+BYD Sime Motors, the official distributor of BYD cars in Malaysia, has launched BYD Cert...
+2026-07-23 20:45:01.623 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD 2026年7月23日 股价 公告」→ 10 条候选
+2026-07-23 20:45:02.827 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=125
+2026-07-23 20:45:04.936 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"比亚迪" "7月23日" site:sina.com.cn」→ 10 条候选
+2026-07-23 20:45:05.366 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD today July 23 2026 latest」→ 10 条候选
+2026-07-23 20:45:07.571 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 5 个 URL（并发）
+2026-07-23 20:45:08.719 | WARNING  | spider.engines:get:105 | 抓取失败 [1/1] https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/news-press-releases/: 403 Client Error: Forbidden for url: https://www.marketscreener.com/quote/stock/BYD-COMPANY-LIMITED-5640763/news-press-releases/，1.5s 后重试
+2026-07-23 20:45:16.312 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 当日去重拦截: https://finance.sina.com.cn/tech/roll/2026-07-23/doc-iniiusky8253441.shtml
+2026-07-23 20:45:16.376 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #126 比亚迪全新B级闪充轿车秦MAX正式发布，将于8月13日上市
+2026-07-23 20:45:16.453 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #127 比亚迪6月欧盟新车注册量同比增长两倍
+2026-07-23 20:45:18.655 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD news 23 July 2026 Europe sales」...
+2026-07-23 20:45:18.656 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 新车 发布」...
+2026-07-23 20:45:18.659 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"BYD" "July 23, 2026" OR "23 July 2026" -youtube -game -wordle」...
+2026-07-23 20:45:22.321 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD news 23 July 2026 Europe sales」→ 10 条候选
+2026-07-23 20:45:24.689 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 新车 发布」→ 10 条候选
+2026-07-23 20:45:25.242 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"BYD" "July 23, 2026" OR "23 July 2026" -youtube -game -wordle」→ 7 条候选
+2026-07-23 20:45:26.909 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 20:45:31.097 | INFO     | agent.tools.web_tools:_emit:69 | [save] ⏭ 当日去重拦截: https://finance.sina.com.cn/wm/2026-07-23/doc-iniivazc5271382.shtml
+2026-07-23 20:45:33.208 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 欧盟 注册量 2026」...
+2026-07-23 20:45:33.209 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Pakistan plant "final stages" July 23 2026」...
+2026-07-23 20:45:34.756 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 欧盟 注册量 2026」→ 10 条候选
+2026-07-23 20:45:36.820 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Pakistan plant "final stages" July 23 2026」→ 10 条候选
+2026-07-23 20:45:38.237 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 20:45:43.286 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「"比亚迪" site:tech.sina.com.cn 2026-07-23」...
+2026-07-23 20:45:43.287 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD "July 23" 2026 site:reuters.com OR site:bloomberg.com OR site:scmp.com」...
+2026-07-23 20:45:44.169 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:45:44.199 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:45:44.227 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-23 20:45:48.559 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「"比亚迪" site:tech.sina.com.cn 2026-07-23」→ 8 条候选
+2026-07-23 20:45:49.770 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD "July 23" 2026 site:reuters.com OR site:bloomberg.com OR site:scmp.com」→ 1 条候选
+2026-07-23 20:45:52.065 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 海豹06 秦MAX 7月23日 发布」...
+2026-07-23 20:45:52.067 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD Sealion 06 Qin MAX July 23 2026 launch」...
+2026-07-23 20:45:53.644 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD Sealion 06 Qin MAX July 23 2026 launch」→ 10 条候选
+2026-07-23 20:45:55.675 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 海豹06 秦MAX 7月23日 发布」→ 10 条候选
+2026-07-23 20:45:57.023 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 3 个 URL（并发）
+2026-07-23 20:46:03.436 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 20:46:03.438 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:46:03.438 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 比亚迪今天正式发布了秦MAX车型,该车将填补比亚迪秦L和汉之间的产品空白,搭载闪充技术以及天神之眼B驾驶辅助系统,将于8月13日上市。该车外观延续比亚迪王朝网家族式龙颜美学设计,座舱主打晨曦紫配色,配...
+2026-07-23 20:46:03.439 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 20:46:03.439 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+比亚迪今天正式发布了秦MAX车型,该车将填补比亚迪秦L和汉之间的产品空白,搭载闪充技术以及天神之眼B驾驶辅助系统,将于8月13日上市。该车外观延续比亚迪王朝网家族式龙颜美学设计...
+2026-07-23 20:46:04.529 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #128 B级满配轿跑！2027款比亚迪海豹06预告图发布：颜值大改
+2026-07-23 20:46:04.580 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #129 将于8月13日上市 比亚迪秦MAX正式发布 搭载闪充技术+天神之眼B
+2026-07-23 20:46:04.627 | INFO     | agent.tools.web_tools:_emit:69 | [save] ✅ #130 2027款比亚迪海豹06预告图 全新设计/尺寸加大 动力续航提升
+2026-07-23 20:46:04.826 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=126
+2026-07-23 20:46:04.828 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:46:04.828 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 欧洲汽车工业协会发布数据显示,比亚迪6月欧盟新车注册量同比增长两倍。同期,特斯拉6月注册量增长72%。...
+2026-07-23 20:46:04.828 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+欧洲汽车工业协会发布数据显示,比亚迪6月欧盟新车注册量同比增长两倍。同期,特斯拉6月注册量增长72%。
+
+
+## 参考相似案例
+
+案例 1: [medium] 德国学界质疑中资...
+2026-07-23 20:46:06.422 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=127
+2026-07-23 20:46:06.464 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-23 20:46:06.466 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:46:06.467 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 2027款比亚迪海豹06预告图正式发布,新车定位于B级满配轿跑,外观设计迎来大幅革新。新车外观改动集中在车头,彻底舍弃旧款大面积前中网,采用新能源车主流的简约封闭式设计。车顶预留激光雷达安装位,预示新...
+2026-07-23 20:46:06.468 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-23 20:46:06.468 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+2027款比亚迪海豹06预告图正式发布,新车定位于B级满配轿跑,外观设计迎来大幅革新。新车外观改动集中在车头,彻底舍弃旧款大面积前中网,采用新能源车主流的简约封闭式设计。车顶预...
+2026-07-23 20:46:06.538 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「比亚迪 7月23日 2026 巴西 工厂 匈牙利」...
+2026-07-23 20:46:06.538 | INFO     | agent.tools.web_tools:_emit:69 | [search] 检索「BYD July 23 2026 Türkiye Turkey factory」...
+2026-07-23 20:46:07.607 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=128
+2026-07-23 20:46:07.609 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:46:07.609 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,比亚迪秦MAX正式发布,该车定位为中型车,将填补比亚迪秦L和汉之间的产品空白,拥有2820mm轴距,搭载闪充技术以及天神之眼B驾驶辅助系统,将于8月13日上市。外观延续王朝网龙颜美学设计,...
+2026-07-23 20:46:07.609 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,比亚迪秦MAX正式发布,该车定位为中型车,将填补比亚迪秦L和汉之间的产品空白,拥有2820mm轴距,搭载闪充技术以及天神之眼B驾驶辅助系统,将于8月13日上市。外观...
+2026-07-23 20:46:07.825 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「BYD July 23 2026 Türkiye Turkey factory」→ 10 条候选
+2026-07-23 20:46:08.426 | INFO     | agent.tools.web_tools:_emit:69 | [search] 「比亚迪 7月23日 2026 巴西 工厂 匈牙利」→ 10 条候选
+2026-07-23 20:46:08.800 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=129
+2026-07-23 20:46:08.802 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-23 20:46:08.802 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 7月23日,比亚迪汽车官方发布了2027款海豹06预告图,新车采用全新设计,车身尺寸提升,车长提升至4870mm,轴距加长至2820mm,并配有激光雷达,预计搭载天神之眼B辅助驾驶系统。动力上继续提供...
+2026-07-23 20:46:08.802 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+7月23日,比亚迪汽车官方发布了2027款海豹06预告图,新车采用全新设计,车身尺寸提升,车长提升至4870mm,轴距加长至2820mm,并配有激光雷达,预计搭载天神之眼B辅助...
+2026-07-23 20:46:10.093 | INFO     | agent.tools.web_tools:_emit:69 | [fetch] 批量抓取 1 个 URL（并发）
+2026-07-23 20:46:10.193 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=130
+2026-07-23 20:46:12.660 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-23 20:46:14.849 | INFO     | agent.tools.web_tools:request_stop:35 | 收到停止请求，将在下一个检查点中断
+2026-07-23 20:46:21.211 | INFO     | api.app:lifespan:21 | 舆情风险监测平台 API 关闭
+2026-07-23 20:49:47.997 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 20:52:36.241 | INFO     | api.app:lifespan:21 | 舆情风险监测平台 API 关闭
+2026-07-23 20:52:45.297 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 20:54:00.903 | INFO     | api.app:lifespan:21 | 舆情风险监测平台 API 关闭
+2026-07-23 20:55:18.573 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 20:55:20.110 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 20:55:20.409 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 20:55:20.534 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:55:20.534 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 20:55:20.534 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:55:20.535 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 20:55:20.923 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 20:55:25.929 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 20:56:15.951 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:56:15.951 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 20:56:15.951 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:56:15.951 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0
+2026-07-23 20:56:16.057 | INFO     | api.app:lifespan:21 | 舆情风险监测平台 API 关闭
+2026-07-23 20:58:01.205 | INFO     | api.app:lifespan:19 | 舆情风险监测平台 API 启动
+2026-07-23 20:58:18.700 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 1
+2026-07-23 20:58:18.717 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 20:58:23.680 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 3
+2026-07-23 20:58:23.910 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:58:23.910 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 2
+2026-07-23 20:58:23.910 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:58:23.911 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 20:58:23.914 | INFO     | api.websocket:ws_endpoint:30 | WebSocket 连接建立，当前连接数: 2
+2026-07-23 20:58:24.223 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:58:24.223 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 1
+2026-07-23 20:58:24.223 | INFO     | api.websocket:ws_endpoint:46 | WebSocket 客户端主动断开
+2026-07-23 20:58:24.224 | INFO     | api.websocket:ws_endpoint:52 | WebSocket 连接断开，当前连接数: 0

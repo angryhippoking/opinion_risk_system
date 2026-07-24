@@ -1,0 +1,281 @@
+2026-07-21 14:32:14.618 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 14:32:14.620 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**今天 00:00 至 14:32**
+
+⚠️ 严格只采集今日（2026-07-21 00:00 至 14:32）发布的信息。
+搜索...
+2026-07-21 14:32:18.165 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-21 14:32:18.168 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:32:18.168 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Huawei Mate 90 выйдет раньше обычного и получит совершенно новый чип Kirin 2026
+Huawei планирует пре...
+2026-07-21 14:32:18.172 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-21 14:32:18.172 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Huawei Mate 90 выйдет раньше обычного и получит совершенно новый чип Kirin 2026
+Huawei п...
+2026-07-21 14:32:19.665 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=39
+2026-07-21 14:32:19.670 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:32:19.671 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): «М.Видео»: в России стали чаще покупать ноутбуки дороже 50 тыс. рублей
+«М.Видео» проанализировала пр...
+2026-07-21 14:32:19.671 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+«М.Видео»: в России стали чаще покупать ноутбуки дороже 50 тыс. рублей
+«М.Видео» проанал...
+2026-07-21 14:32:22.346 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=40
+2026-07-21 14:33:13.623 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 14:33:13.664 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 14:33:22.426 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-21 14:33:22.436 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:33:22.437 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Voyah's "Xiaomi YU7 challenger" Passion S to open pre-sales on July 24
+Dongfeng's Voyah brand has of...
+2026-07-21 14:33:22.442 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-21 14:33:22.443 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Voyah's "Xiaomi YU7 challenger" Passion S to open pre-sales on July 24
+Dongfeng's Voyah ...
+2026-07-21 14:33:24.110 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=41
+2026-07-21 14:33:24.120 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:33:24.120 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Xiaomi officially teases new Poco phone in orange finish
+The standard Poco M8 launched in January 20...
+2026-07-21 14:33:24.120 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Xiaomi officially teases new Poco phone in orange finish
+The standard Poco M8 launched i...
+2026-07-21 14:33:25.800 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=42
+2026-07-21 14:33:25.807 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:33:25.808 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Xiaomi Raises 2026 Smartphone Shipment Target to 110 Million Units
+Xiaomi is reportedly becoming mor...
+2026-07-21 14:33:25.808 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Xiaomi Raises 2026 Smartphone Shipment Target to 110 Million Units
+Xiaomi is reportedly ...
+2026-07-21 14:33:26.902 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=43
+2026-07-21 14:34:13.937 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 14:34:14.009 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 14:34:14.079 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 14:34:14.127 | INFO     | agent.reporter:generate:161 | 开始生成daily报告: 2026-07-21 00:00:00 ~ 2026-07-21 23:59:59
+2026-07-21 14:34:14.132 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 5 条舆情
+2026-07-21 14:34:14.135 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 4 条预警
+2026-07-21 14:34:14.136 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-21 14:34:14.146 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 14:34:14.147 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-21 00:00 ~ 2026-07-21 23:59
+
+## 数据统计摘要
+- 舆情总数: 5 条
+- ...
+2026-07-21 14:34:26.008 | INFO     | agent.reporter:_save_report:325 | 报告已写入数据库: id=33
+2026-07-21 14:34:26.010 | INFO     | agent.reporter:_save_to_file:360 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\daily\舆情日报_2026-07-21_20260721_143426.md
+2026-07-21 14:34:26.010 | INFO     | agent.reporter:generate:195 | 报告生成完成: 舆情日报 2026-07-21, 长度=2073 字符
+2026-07-21 14:34:27.160 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-21 14:34:27.163 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:34:27.164 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 消息称小米手机今年出货目标由9000万部上调至1.1亿部,内部认为存储行情有望反转
+IT之家7月21日消息,界面新闻今天(21日)援引供应链消息称,小米已将2026年全年智能手机出货目标从约9000万...
+2026-07-21 14:34:27.169 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-21 14:34:27.170 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+消息称小米手机今年出货目标由9000万部上调至1.1亿部,内部认为存储行情有望反转
+IT之家7月21日消息,界面新闻今天(21日)援引供应链消息称,小米已将2026年全年智能手...
+2026-07-21 14:34:28.615 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=44
+2026-07-21 14:34:28.622 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:34:28.622 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 小米上调手机出货目标,增量多为低端机型
+7月21日,界面新闻从供应链获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16%,上调的增量部分主要来自低端机型。一位接近...
+2026-07-21 14:34:28.622 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+小米上调手机出货目标,增量多为低端机型
+7月21日,界面新闻从供应链获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16%,上调的增量部分主...
+2026-07-21 14:34:30.238 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=45
+2026-07-21 14:34:30.244 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:34:30.245 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 小米上调手机出货目标
+7月21日,界面新闻从供应链获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16%,上调的增量部分主要来自低端机型。一位接近小米的人士表示,此...
+2026-07-21 14:34:30.245 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+小米上调手机出货目标
+7月21日,界面新闻从供应链获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16%,上调的增量部分主要来自低端机型。一...
+2026-07-21 14:34:31.704 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=46
+2026-07-21 14:34:31.708 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 14:34:31.709 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 小米平板9通过认证!骁龙8系芯片 9720mAh大电池
+快科技7月21日消息,日前,小米一款型号为M656BA的平板电脑通过国家3C认证,数码博主"数码闲聊站"表示,该机就是小米平板9。认证信息显示,...
+2026-07-21 14:34:31.709 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+小米平板9通过认证!骁龙8系芯片 9720mAh大电池
+快科技7月21日消息,日前,小米一款型号为M656BA的平板电脑通过国家3C认证,数码博主"数码闲聊站"表示,该机就是小...
+2026-07-21 14:34:33.198 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=47
+2026-07-21 14:50:02.659 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 14:50:02.660 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**2026-07-14 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-21 14:53:33.804 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 14:53:33.805 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**今天 00:00 至 14:53**
+
+⚠️ 严格只采集今日（2026-07-21 00:00 至 14:53）发布的信息。
+搜索...
+2026-07-21 15:00:47.262 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 15:00:47.262 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**今天 00:00 至 15:00**
+
+⚠️ 严格只采集今日（2026-07-21 00:00 至 15:00）发布的信息。
+搜索...
+2026-07-21 15:03:08.981 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 15:03:08.981 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**2026-07-14 至 今天 00:00**
+
+⚠️ **最多采集 20 篇**，达到上限后立即停止并汇报（工具会自动拦截超标保...
+2026-07-21 15:06:53.018 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 15:06:53.018 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**今天 00:00 至 15:06**
+
+⚠️ 严格只采集今日（2026-07-21 00:00 至 15:06）发布的信息。
+搜索...
+2026-07-21 15:09:57.450 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-21 15:09:57.454 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 15:09:57.455 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): Xiaomi Raises 2026 Smartphone Shipment Target to 110 Million Units
+Xiaomi has reportedly raised its ...
+2026-07-21 15:09:57.460 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-21 15:09:57.460 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+Xiaomi Raises 2026 Smartphone Shipment Target to 110 Million Units
+Xiaomi has reportedly...
+2026-07-21 15:09:58.642 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=1
+2026-07-21 15:09:58.647 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 15:09:58.648 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 增幅约16%!小米上调2026年手机出货目标至1.1亿部
+【CNMO科技消息】7月21日,CNMO科技从界面新闻获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16...
+2026-07-21 15:09:58.648 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+增幅约16%!小米上调2026年手机出货目标至1.1亿部
+【CNMO科技消息】7月21日,CNMO科技从界面新闻获悉,小米已将2026年全年智能手机出货目标从约9000万部上调...
+2026-07-21 15:09:59.846 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=2
+2026-07-21 15:09:59.850 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 15:09:59.851 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): 小米上调手机出货目标
+7月21日,界面新闻从供应链获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16%,上调的增量部分主要来自低端机型。一位接近小米的人士表示,此...
+2026-07-21 15:09:59.851 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+小米上调手机出货目标
+7月21日,界面新闻从供应链获悉,小米已将2026年全年智能手机出货目标从约9000万部上调至1.1亿部,增幅约16%,上调的增量部分主要来自低端机型。一...
+2026-07-21 15:10:01.112 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=3
+2026-07-21 15:10:52.727 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 15:10:52.764 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 15:10:52.823 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 15:10:52.889 | INFO     | agent.reporter:generate:161 | 开始生成daily报告: 2026-07-21 00:00:00 ~ 2026-07-21 23:59:59
+2026-07-21 15:10:52.892 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 3 条舆情
+2026-07-21 15:10:52.895 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 3 条预警
+2026-07-21 15:10:52.896 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-21 15:10:52.906 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 15:10:52.906 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-21 00:00 ~ 2026-07-21 23:59
+
+## 数据统计摘要
+- 舆情总数: 3 条
+- ...
+2026-07-21 15:41:54.554 | INFO     | agent.reporter:generate:161 | 开始生成daily报告: 2026-07-21 00:00:00 ~ 2026-07-21 23:59:59
+2026-07-21 15:41:54.559 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 3 条舆情
+2026-07-21 15:41:54.562 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 3 条预警
+2026-07-21 15:41:54.563 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-21 15:41:54.572 | INFO     | agent.base:build:133 | Agent [CollectorAgent] 构建完成，工具数: 4
+2026-07-21 15:41:54.572 | DEBUG    | agent.base:run:159 | 执行: 目标：**小米** | 日期：2026-07-21 | 时间范围：**今天 00:00 至 15:41**
+
+⚠️ 严格只采集今日（2026-07-21 00:00 至 15:41）发布的信息。
+搜索...
+2026-07-21 15:41:54.575 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 15:41:54.575 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-21 00:00 ~ 2026-07-21 23:59
+
+## 数据统计摘要
+- 舆情总数: 3 条
+- ...
+2026-07-21 15:42:05.801 | INFO     | agent.reporter:_save_report:325 | 报告已写入数据库: id=1
+2026-07-21 15:42:05.802 | INFO     | agent.reporter:_save_to_file:360 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\daily\舆情日报_2026-07-21_20260721_154205.md
+2026-07-21 15:42:05.802 | INFO     | agent.reporter:generate:195 | 报告生成完成: 舆情日报 2026-07-21, 长度=2345 字符
+2026-07-21 15:42:05.808 | INFO     | agent.reporter:generate:161 | 开始生成weekly报告: 2026-07-20 00:00:00 ~ 2026-07-26 23:59:59
+2026-07-21 15:42:05.809 | INFO     | agent.reporter:generate:169 | 从 DB 查询到 3 条舆情
+2026-07-21 15:42:05.810 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 3 条预警
+2026-07-21 15:42:05.811 | INFO     | agent.reporter:generate:187 | 调用 LLM 生成报告...
+2026-07-21 15:42:05.816 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 15:42:05.816 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-20 ~ 2026-07-26（7 天）
+
+## 数据统计摘要
+- 舆情总数: 3 条
+- 情感分布: 正...
+2026-07-21 15:42:35.185 | INFO     | agent.reporter:_save_report:325 | 报告已写入数据库: id=2
+2026-07-21 15:42:35.187 | INFO     | agent.reporter:_save_to_file:360 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\weekly\舆情周报_2026-07-20_-_2026-07-26_20260721_154235.md
+2026-07-21 15:42:35.187 | INFO     | agent.reporter:generate:195 | 报告生成完成: 舆情周报 2026-07-20 ~ 2026-07-26, 长度=6175 字符
+2026-07-21 15:51:43.275 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-21 15:51:43.278 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 15:51:43.278 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): itc.ua/news/pervyj-test-drajv-novogo-xiaomi-su7-2026-apple-car...
+...
+2026-07-21 15:51:43.282 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-21 15:51:43.283 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+itc.ua/news/pervyj-test-drajv-novogo-xiaomi-su7-2026-apple-car...
+
+
+
+## 参考相似案例
+
+案例 1: [l...
+2026-07-21 15:51:44.594 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=4
+2026-07-21 16:14:02.283 | DEBUG    | agent.alerter:evaluate:165 | 无需预警
+2026-07-21 16:14:02.283 | INFO     | agent.reporter:generate:167 | 开始生成monthly报告: 2026-07-01 00:00:00 ~ 2026-07-31 23:59:59
+2026-07-21 16:14:02.289 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 4 条舆情
+2026-07-21 16:14:02.294 | INFO     | agent.reporter:generate:181 | 从 DB 查询到 3 条预警
+2026-07-21 16:14:02.295 | INFO     | agent.reporter:generate:193 | 调用 LLM 生成报告...
+2026-07-21 16:14:02.310 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 16:14:02.310 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-07-01 ~ 2026-07-31（约 30 天）
+
+## 数据统计摘要
+- 舆情总数: 4 条
+- 情感分布...
+2026-07-21 16:14:33.578 | INFO     | agent.reporter:_save_report:333 | 报告已写入数据库: id=3
+2026-07-21 16:14:33.579 | INFO     | agent.reporter:_save_to_file:368 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\monthly\舆情月报_2026-07_20260721_161433.md
+2026-07-21 16:14:33.579 | INFO     | agent.reporter:generate:201 | 报告生成完成: 舆情月报 2026-07, 长度=6415 字符
+2026-07-21 16:17:05.980 | INFO     | agent.analyzer:_ensure_knowledge_base:115 | 知识库已就绪，案例数: 12
+2026-07-21 16:17:06.013 | INFO     | agent.analyzer:analyze:177 | 检索到 3 个相似案例
+2026-07-21 16:17:06.014 | DEBUG    | agent.analyzer:analyze:185 | 分析文本 (前100字): m.163.com/dy/article/KPN3UA9Q055655IR.html
+不是我的菜 !百亿私募董事长深夜改口,小米争议背后|小米集团|知名企业|私募董事长|股价|雷军_手机网易网 打开网...
+2026-07-21 16:17:06.196 | INFO     | agent.base:build:133 | Agent [AnalyzerAgent] 构建完成，工具数: 0
+2026-07-21 16:17:06.197 | DEBUG    | agent.base:run:159 | 执行: 请分析以下舆情文本：
+
+m.163.com/dy/article/KPN3UA9Q055655IR.html
+不是我的菜 !百亿私募董事长深夜改口,小米争议背后|小米集团|知名企业|私募董事长|股价|...
+2026-07-21 16:17:08.013 | INFO     | agent.analyzer:analyze_and_save:289 | 分析结果已回填至 opinions_cleaned id=5
+2026-07-21 16:17:34.310 | INFO     | agent.reporter:generate:167 | 开始生成daily报告: 2026-04-04 00:00:00 ~ 2026-04-04 23:59:59
+2026-07-21 16:17:34.312 | INFO     | agent.reporter:_fetch_opinions:257 | analyzed_at 无匹配，按 cleaned_at 查询
+2026-07-21 16:17:34.316 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 0 条舆情
+2026-07-21 16:17:34.318 | INFO     | agent.reporter:generate:181 | 从 DB 查询到 0 条预警
+2026-07-21 16:17:34.318 | INFO     | agent.reporter:generate:193 | 调用 LLM 生成报告...
+2026-07-21 16:17:34.327 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 16:17:34.340 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-04-04 00:00 ~ 2026-04-04 23:59
+
+## 数据统计摘要
+- 舆情总数: 0 条
+- ...
+2026-07-21 16:17:36.575 | INFO     | agent.tools.reporter_tools:query_opinions_by_timerange:87 | 查询舆情: time=2026-04-04T00:00:00~2026-04-04T23:59:59, total=0, returned=0
+2026-07-21 16:17:36.580 | INFO     | agent.tools.reporter_tools:query_alerts_by_timerange:151 | 查询预警: time=2026-04-04T00:00:00~2026-04-04T23:59:59, total=0, returned=0
+2026-07-21 16:17:45.698 | INFO     | agent.reporter:_save_report:333 | 报告已写入数据库: id=4
+2026-07-21 16:17:45.700 | INFO     | agent.reporter:_save_to_file:368 | 报告已保存到文件: C:\Users\17320\Desktop\py-pro\LangChain\opinion_risk_system\outputs\daily\舆情日报_2026-04-04_20260721_161745.md
+2026-07-21 16:17:45.700 | INFO     | agent.reporter:generate:201 | 报告生成完成: 舆情日报 2026-04-04, 长度=1849 字符
+2026-07-21 16:17:45.731 | INFO     | agent.reporter:generate:167 | 开始生成weekly报告: 2026-03-30 00:00:00 ~ 2026-04-05 23:59:59
+2026-07-21 16:17:45.733 | INFO     | agent.reporter:_fetch_opinions:257 | analyzed_at 无匹配，按 cleaned_at 查询
+2026-07-21 16:17:45.734 | INFO     | agent.reporter:generate:175 | 从 DB 查询到 0 条舆情
+2026-07-21 16:17:45.736 | INFO     | agent.reporter:generate:181 | 从 DB 查询到 0 条预警
+2026-07-21 16:17:45.736 | INFO     | agent.reporter:generate:193 | 调用 LLM 生成报告...
+2026-07-21 16:17:45.745 | INFO     | agent.base:build:133 | Agent [ReporterAgent] 构建完成，工具数: 3
+2026-07-21 16:17:45.745 | DEBUG    | agent.base:run:159 | 执行: 请根据以下舆情数据和预警信息，生成一份专业的**舆情**。
+
+## 时间范围
+2026-03-30 ~ 2026-04-05（7 天）
+
+## 数据统计摘要
+- 舆情总数: 0 条
+- 情感分布: 正...
