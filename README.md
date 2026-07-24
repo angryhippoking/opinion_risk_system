@@ -109,26 +109,22 @@ python -c "from db.database import init_db; init_db()"
 ### 3. 启动
 
 ```bash
-# 全自动流水线（采集→分析→预警→报告）
-python run_pipeline.py
+# 全自动流水线gui（采集→分析→预警→报告）
+python run_pipeline_gui.py
+
+# 启动 API 服务
+python main.py
+
 
 # 单次测试模式
 python run_pipeline.py --once
-
 # 历史采集（补采过去 7 天）
 python run_pipeline.py --history
-
 # 指定目标公司
 python run_pipeline.py --company 比亚迪
-
-# 启动 API 服务
-python main.py --port 8000
-
 # 后台管理 GUI
 python admin.py
 ```
-
-访问 `http://localhost:8000/docs` 查看 Swagger API 文档。
 
 ## 🤖 核心 Agent
 
